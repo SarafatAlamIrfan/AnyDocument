@@ -4,6 +4,8 @@
 
 AnyDocument is a single-page web app that reads 130+ file types and lets you edit them and save to the format you need. Everything runs locally in your browser tab; your files are never uploaded.
 
+![AnyDocument home screen: open files, start a new document and see supported formats](docs/screenshot.png)
+
 ## Use it
 
 Open `index.html` in any modern browser (Chrome, Edge, Brave, Firefox, Safari). Or turn on **GitHub Pages** for this repository (Settings → Pages → Deploy from a branch → `main`, root folder) and use it online.
