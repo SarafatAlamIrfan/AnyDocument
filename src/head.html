@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AnyDocument</title>
+<meta name="claude:search" content="AnyDocument is a browser-based document viewer and editor that opens and edits Word, PDF, spreadsheet, presentation, eBook, Markdown, code, data and email files. You drop or open a file, edit it with a ribbon toolbar, then export it to formats such as DOCX, PDF, XLSX, PPTX, ODT, RTF, EPUB, HTML or Markdown. It looks like a desktop office suite with tabs, a ribbon and white paper pages on a steel-grey desk. Also known as an online office suite, universal file viewer or document converter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+<style>
+/* VOICE: a calm, exact office workstation; tools recede, the document leads.
+   IDEA: a drafting desk — white paper sheets laid on a steel desk under a control strip.
+   PICTURE: the open document itself, page-shaped, centred on the desk.
+   COLOUR and TYPE: steel #d5dbe0 desk, white paper, black ink, alarm red #e8251a accent; night desk #16191c. Inter Tight titles, Inter UI.
+   LAYOUT: top bar, tab strip, ribbon, side panel + desk + optional inspector, status line. */
+:root{color-scheme:light dark;
+--desk:light-dark(#d5dbe0,#16191c);--panel:light-dark(#ffffff,#1f2428);--panel2:light-dark(#f2f4f6,#262b30);
+--ink:light-dark(#0d0f11,#e8ebee);--mute:light-dark(#5b6670,#9aa5ae);--line:light-dark(#c3cbd2,#353c42);
+--acc:#e8251a;--acc-ink:#fff;--sel:light-dark(#fde3e1,#4a1f1c);--paper:#fff;--paper-ink:#111;--focus:light-dark(#1240e0,#7d9bff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:14px/1.45 Inter,system-ui,sans-serif;overflow:hidden}
+button,select,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.01em}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>

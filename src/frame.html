@@ -1,0 +1,111 @@
+<style>
+#app{display:grid;grid-template-rows:46px auto minmax(0,1fr) 26px;height:100dvh}
+#top{display:flex;align-items:center;gap:6px;padding:0 10px;background:var(--panel);border-bottom:1px solid var(--line)}
+#brand{display:flex;align-items:center;gap:8px;font:700 17px "Inter Tight",sans-serif;margin-right:10px;white-space:nowrap}
+#brand i{display:grid;place-items:center;width:28px;height:28px;border-radius:6px;background:var(--acc);color:#fff;font-size:16px}
+.menu{position:relative}
+.mbtn,.tbtn{height:32px;padding:0 10px;border:0;background:none;border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.mbtn:hover,.tbtn:hover{background:var(--panel2)}
+.tbtn.primary{background:var(--acc);color:#fff}.tbtn.primary:hover{filter:brightness(1.08);background:var(--acc)}
+.drop{position:absolute;top:36px;left:0;min-width:240px;background:var(--panel);border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 32px #0003;padding:5px;z-index:60;display:none;max-height:75vh;overflow:auto}
+.menu.open>.drop{display:block}
+.drop button{display:flex;width:100%;align-items:center;gap:10px;border:0;background:none;padding:7px 10px;border-radius:5px;cursor:pointer;text-align:left}
+.drop button:hover{background:var(--panel2)}.drop button small{margin-left:auto;color:var(--mute)}
+.drop hr{border:0;border-top:1px solid var(--line);margin:4px}
+.drop .lbl{font-size:12px;color:var(--mute);padding:6px 10px 2px}
+#top .sp{flex:1}
+#tabs{display:flex;gap:2px;padding:4px 8px 0;background:var(--panel2);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:thin}
+#tabs:empty{padding:0;border:0;height:0}
+.tab{display:flex;align-items:center;gap:6px;height:32px;padding:0 6px 0 12px;border:1px solid transparent;border-bottom:0;border-radius:7px 7px 0 0;cursor:pointer;white-space:nowrap;max-width:240px;flex:none;color:var(--mute)}
+.tab.on{background:var(--panel);border-color:var(--line);color:var(--ink);margin-bottom:-1px}
+.tab span{overflow:hidden;text-overflow:ellipsis}
+.tab .x{border:0;background:none;width:22px;height:22px;border-radius:4px;cursor:pointer;color:inherit}
+.tab .x:hover{background:var(--sel)}
+.tab.dirty span::after{content:" •";color:var(--acc)}
+#main{position:relative;overflow:hidden}
+.view{position:absolute;inset:0;display:none;grid-template-rows:auto minmax(0,1fr)}
+.view.on{display:grid}
+#status{display:flex;align-items:center;gap:16px;padding:0 12px;background:var(--panel);border-top:1px solid var(--line);font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden}
+#status b{color:var(--ink);font-weight:500}
+#status .sp{flex:1}#st-left{overflow:hidden;text-overflow:ellipsis}
+@media(max-width:640px){#brand{font-size:0;margin-right:2px}#brand i{font-size:16px}.mbtn span,.tbtn span{display:none}#b-full{display:none}#st-right{display:none}#top{gap:2px;padding:0 6px}}
+/* ribbon */
+.ribbon{display:flex;align-items:center;gap:2px;padding:5px 8px;background:var(--panel);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:thin;flex-wrap:nowrap}
+.ribbon .grp{display:flex;align-items:center;gap:1px;padding:0 6px;border-right:1px solid var(--line);flex:none}
+.ribbon .grp:last-child{border-right:0}
+.rb{min-width:32px;height:32px;border:0;background:none;border-radius:5px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:5px;font-size:16px;padding:0 6px;flex:none;color:var(--ink)}
+.rb span{font-size:13px}
+.rb:hover{background:var(--panel2)}.rb.on{background:var(--sel);color:var(--acc)}
+.rb:disabled{opacity:.35;cursor:default}
+.ribbon select,.ribbon input[type=text],.ribbon input[type=number],.ribbon input[type=search]{height:30px;border:1px solid var(--line);border-radius:5px;background:var(--panel);padding:0 6px;font-size:13px;flex:none}
+.ribbon input[type=color]{width:30px;height:30px;padding:2px;border:1px solid var(--line);border-radius:5px;background:var(--panel);flex:none}
+.cpick{position:relative;display:inline-flex}
+.cpick input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.cpick .rb{border-bottom:3px solid var(--c,#e8251a)}
+/* workspace */
+.ws{display:flex;min-height:0;height:100%}
+.side{width:250px;flex:none;background:var(--panel);border-right:1px solid var(--line);overflow:auto;display:flex;flex-direction:column}
+.side.right{border-right:0;border-left:1px solid var(--line)}
+.side[hidden]{display:none}
+.side h3{font-size:13px;margin:0;padding:12px 14px 6px;color:var(--mute);font-weight:600}
+.side .list{padding:0 6px 10px}
+.side .item{display:block;width:100%;text-align:left;border:0;background:none;padding:6px 8px;border-radius:5px;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.side .item:hover{background:var(--panel2)}.side .item.on{background:var(--sel);color:var(--acc)}
+.desk{flex:1;overflow:auto;position:relative;background:var(--desk)}
+.paper{background:var(--paper);color:var(--paper-ink);box-shadow:0 1px 3px #0002,0 8px 24px #0001;margin:24px auto}
+.empty{padding:40px;text-align:center;color:var(--mute)}
+.note{margin:12px auto;max-width:860px;padding:10px 14px;border-radius:8px;background:var(--panel);border:1px solid var(--line);font-size:13px;display:flex;gap:10px;align-items:flex-start}
+.note i{color:var(--acc);font-size:18px;line-height:1}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;padding:4px 14px 12px;font-size:12.5px}
+.kv dt{color:var(--mute)}.kv dd{margin:0;overflow-wrap:anywhere}
+@media(max-width:760px){.side{position:absolute;z-index:20;top:0;bottom:0;box-shadow:0 0 30px #0004}.side.right{right:0}.side.auto{display:none}.side.auto.show{display:flex}}
+/* modal + toast */
+#modalwrap{position:fixed;inset:0;background:#0007;display:none;place-items:center;z-index:100;padding:16px}
+#modalwrap.on{display:grid}
+.modal{background:var(--panel);border-radius:12px;width:min(520px,100%);max-height:90vh;display:flex;flex-direction:column;box-shadow:0 20px 60px #0006}
+.modal.wide{width:min(920px,100%)}
+.modal h2{margin:0;padding:16px 18px 8px;font-size:18px}
+.modal .mb{padding:4px 18px 12px;overflow:auto}
+.modal .mf{display:flex;justify-content:flex-end;gap:8px;padding:12px 18px;border-top:1px solid var(--line)}
+.modal label{display:block;margin:10px 0 4px;font-size:13px;color:var(--mute)}
+.modal input:not([type=checkbox]):not([type=color]),.modal select,.modal textarea{width:100%;height:40px;border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:0 10px;font-size:15px}
+.modal textarea{height:120px;padding:8px 10px}
+.modal .chk{display:flex;gap:8px;align-items:center;color:var(--ink)}
+.btn{height:38px;padding:0 16px;border-radius:7px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-weight:500}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+#toasts{position:fixed;bottom:40px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;gap:6px;z-index:120;pointer-events:none}
+.toast{background:#111;color:#fff;padding:9px 14px;border-radius:8px;font-size:13px;box-shadow:0 8px 24px #0005;max-width:80vw}
+.toast.err{background:var(--acc)}
+#busy{position:fixed;inset:0;display:none;place-items:center;background:#0003;z-index:110}
+#busy.on{display:grid}
+#busy div{background:var(--panel);padding:14px 20px;border-radius:10px;display:flex;gap:10px;align-items:center;box-shadow:0 10px 30px #0004}
+#busy i{animation:spin 1s linear infinite;display:inline-block;color:var(--acc);font-size:18px}
+@keyframes spin{to{transform:rotate(360deg)}}
+#dropveil{position:fixed;inset:0;border:4px dashed var(--acc);background:#e8251a14;display:none;z-index:90;place-items:center;font:600 22px "Inter Tight";pointer-events:none}
+#dropveil.on{display:grid}
+.ctx{position:fixed;z-index:80;background:var(--panel);border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 32px #0003;padding:4px;min-width:200px}
+.ctx button{display:flex;gap:8px;width:100%;border:0;background:none;padding:7px 10px;border-radius:5px;cursor:pointer;text-align:left}
+.ctx button:hover{background:var(--panel2)}
+</style>
+<div id="app">
+  <header id="top">
+    <div id="brand"><i class="ri-file-paper-2-fill"></i>AnyDocument</div>
+    <div class="menu" id="m-new"><button class="mbtn"><i class="ri-file-add-line"></i><span>New</span></button><div class="drop"></div></div>
+    <button class="tbtn primary" id="b-open"><i class="ri-folder-open-line"></i><span>Open</span></button>
+    <div class="menu" id="m-save"><button class="mbtn" id="b-savemenu"><i class="ri-download-2-line"></i><span>Save / Export</span></button><div class="drop"></div></div>
+    <button class="mbtn" id="b-print" title="Print (Ctrl+P)"><i class="ri-printer-line"></i></button>
+    <button class="mbtn" id="b-info" title="File properties"><i class="ri-information-line"></i></button>
+    <div class="sp"></div>
+    <button class="mbtn" id="b-home" title="Home"><i class="ri-home-5-line"></i></button>
+    <button class="mbtn" id="b-full" title="Full screen"><i class="ri-fullscreen-line"></i></button>
+    <button class="mbtn" id="b-theme" title="Light / dark"><i class="ri-contrast-2-line"></i></button>
+    <input type="file" id="fileinput" multiple hidden>
+  </header>
+  <nav id="tabs"></nav>
+  <main id="main"></main>
+  <footer id="status"><span id="st-left">Ready</span><span class="sp"></span><span id="st-right"></span></footer>
+</div>
+<div id="modalwrap"></div>
+<div id="toasts"></div>
+<div id="busy"><div><i class="ri-loader-4-line"></i><span>Working…</span></div></div>
+<div id="dropveil">Drop files to open them</div>
