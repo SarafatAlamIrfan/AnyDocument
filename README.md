@@ -8,7 +8,9 @@ AnyDocument is a single-page web app that reads 130+ file types and lets you edi
 
 ## Use it
 
-Open `index.html` in any modern browser (Chrome, Edge, Brave, Firefox, Safari). Or turn on **GitHub Pages** for this repository (Settings → Pages → Deploy from a branch → `main`, root folder) and use it online.
+**Live app: https://anydocument.vercel.app/**
+
+Or open `index.html` in any modern browser (Chrome, Edge, Brave, Firefox, Safari).
 
 An internet connection is needed the first time each kind of file is opened, to load the reader libraries from the jsDelivr CDN.
 
@@ -50,7 +52,7 @@ An internet connection is needed the first time each kind of file is opened, to 
 - Every page has a unique title, description, canonical URL, Open Graph and Twitter card, and JSON-LD (WebApplication, WebPage, BreadcrumbList, HowTo, FAQPage, ItemList, Person).
 - Each page opens with a direct "quick answer", then structured facts, steps and a visible FAQ that matches its schema.
 - `llms.txt` and `llms-full.txt` give AI assistants a clean summary of every format and converter; `robots.txt` explicitly welcomes search and AI crawlers.
-- The site address is set once in `seo/gen.py` (`SITE`). If you host somewhere other than GitHub Pages, change it and regenerate.
+- The site address is set once in `seo/gen.py` (`SITE`, currently `https://anydocument.vercel.app/`). If the address changes, update it and regenerate.
 
 ## Built with
 

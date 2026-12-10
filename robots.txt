@@ -62,4 +62,4 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://sarafatalamirfan.github.io/AnyDocument/sitemap.xml
+Sitemap: https://anydocument.vercel.app/sitemap.xml
