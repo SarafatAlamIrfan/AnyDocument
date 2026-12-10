@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Generates AnyDocument's SEO landing pages, hubs, sitemap, robots.txt and llms.txt.
 Usage: python3 seo/gen.py [output-folder]   (default: repository root)
-Change SITE below if the app moves to another address."""
+Change SITE below if the app moves to another address (currently Vercel)."""
 import json, os, sys, html, datetime
 sys.path.insert(0, os.path.dirname(__file__))
 from formats import F, ALIASES
 
-SITE = 'https://sarafatalamirfan.github.io/AnyDocument/'
+SITE = 'https://anydocument.vercel.app/'
 REPO = 'https://github.com/SarafatAlamIrfan/AnyDocument'
 AUTHOR = 'Md Sarafat Alam Mozumder'
 AUTHOR_URL = 'https://github.com/SarafatAlamIrfan'
