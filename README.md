@@ -39,6 +39,18 @@ An internet connection is needed the first time each kind of file is opened, to 
 - `index.html` – the complete, ready-to-run app (built from `src/`).
 - `src/` – source modules: `core.js` (shell and helpers), `rich.js` (word processor and exporters), `pdf.js`, `sheet.js`, `slides.js`, `ebook.js`, `mail.js`, `code.js`, `fixed.js`, `app.js` (routing and home screen), plus `head.html` and `frame.html`.
 - `build.sh` – joins `src/` back into `index.html`.
+- `seo/` – `gen.py` generates the landing pages, sitemap, robots.txt, llms.txt and the home page's SEO block; `formats.py` holds the facts about each format. Run `python3 seo/gen.py` then `./build.sh` after changing them.
+- `open-*-file-online.html` – one landing page per file format (127 pages).
+- `*-converter.html` – one page per real conversion the app performs (50 pages).
+- `file-formats.html`, `converters.html` – hub pages linking to all of the above.
+- `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `manifest.webmanifest`, `404.html`, `assets/` – search, AI-assistant and install metadata, icons and the social preview image.
+
+## SEO, GEO and AEO
+
+- Every page has a unique title, description, canonical URL, Open Graph and Twitter card, and JSON-LD (WebApplication, WebPage, BreadcrumbList, HowTo, FAQPage, ItemList, Person).
+- Each page opens with a direct "quick answer", then structured facts, steps and a visible FAQ that matches its schema.
+- `llms.txt` and `llms-full.txt` give AI assistants a clean summary of every format and converter; `robots.txt` explicitly welcomes search and AI crawlers.
+- The site address is set once in `seo/gen.py` (`SITE`). If you host somewhere other than GitHub Pages, change it and regenerate.
 
 ## Built with
 

@@ -1,0 +1,1335 @@
+# AnyDocument
+
+> Free, open-source online document viewer, editor and converter that runs entirely in the web browser. It opens 130+ file formats and never uploads the user's files. Made by Md Sarafat Alam Mozumder.
+
+- App: https://sarafatalamirfan.github.io/AnyDocument/
+- Source code: https://github.com/SarafatAlamIrfan/AnyDocument
+
+## Key facts
+- Opens 130+ file formats in the browser: Word (DOCX, DOC, ODT, RTF, WPD, HWP), PDF, Excel (XLSX, XLS, ODS, CSV, Numbers), PowerPoint (PPTX, PPT, ODP), eBooks (EPUB, MOBI, AZW3, FB2), Markdown, LaTeX, HTML, XML, JSON, YAML, email (EML, MSG), XPS and more.
+- Edits documents with a word-processor ribbon, spreadsheets with ~150 formulas and charts, and presentations with a slide editor and slideshow.
+- PDF tools: annotate, highlight, sign, fill forms, merge, split, extract, rotate and reorder pages.
+- Converts between formats: DOCX/ODT/RTF/PDF/HTML/Markdown/EPUB, XLSX/XLS/ODS/CSV/JSON, PPTX/PDF, JSON/YAML/XML/CSV, MSG/EML and more.
+- Private: files are processed locally in the browser and never uploaded. Free, no account, no watermark, open source.
+- Honest limits: proprietary layouts (InDesign, Publisher, QuarkXPress, PageMaker, OneNote), DjVu and CHM content can only be recovered as text, pictures and details; DRM-protected eBooks do not open; macros are never run.
+
+## How to use
+1. Open https://sarafatalamirfan.github.io/AnyDocument/
+2. Click Open (Ctrl+O) or drag a file onto the page.
+3. View or edit it.
+4. Use Save / Export to download it in another format.
+
+## Hubs
+- [All file formats](https://sarafatalamirfan.github.io/AnyDocument/file-formats.html): what each format is and how to open it
+- [All converters](https://sarafatalamirfan.github.io/AnyDocument/converters.html): free private conversions
+
+## File format pages
+- [Microsoft Word Open XML Document (.docx)](https://sarafatalamirfan.github.io/AnyDocument/open-docx-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Microsoft Word 97–2003 Binary Document (.doc)](https://sarafatalamirfan.github.io/AnyDocument/open-doc-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Microsoft Word Macro-Enabled Document (.docm)](https://sarafatalamirfan.github.io/AnyDocument/open-docm-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Microsoft Word Template (.dotx)](https://sarafatalamirfan.github.io/AnyDocument/open-dotx-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Microsoft Word 97–2003 Template (.dot)](https://sarafatalamirfan.github.io/AnyDocument/open-dot-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Microsoft Word Macro-Enabled Template (.dotm)](https://sarafatalamirfan.github.io/AnyDocument/open-dotm-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [OpenDocument Text (.odt)](https://sarafatalamirfan.github.io/AnyDocument/open-odt-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [OpenDocument Text Template (.ott)](https://sarafatalamirfan.github.io/AnyDocument/open-ott-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Flat OpenDocument Text (.fodt)](https://sarafatalamirfan.github.io/AnyDocument/open-fodt-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [StarOffice / OpenOffice.org 1.x Writer (.sxw)](https://sarafatalamirfan.github.io/AnyDocument/open-sxw-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Rich Text Format (.rtf)](https://sarafatalamirfan.github.io/AnyDocument/open-rtf-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [WordPerfect Document (.wpd)](https://sarafatalamirfan.github.io/AnyDocument/open-wpd-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Microsoft Works / WPS Office Document (.wps)](https://sarafatalamirfan.github.io/AnyDocument/open-wps-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Hangul Word Processor Document (.hwp)](https://sarafatalamirfan.github.io/AnyDocument/open-hwp-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Hangul OWPML Document (.hwpx)](https://sarafatalamirfan.github.io/AnyDocument/open-hwpx-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Windows Write Document (.wri)](https://sarafatalamirfan.github.io/AnyDocument/open-wri-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [AbiWord Document (.abw)](https://sarafatalamirfan.github.io/AnyDocument/open-abw-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Apple Pages Document (.pages)](https://sarafatalamirfan.github.io/AnyDocument/open-pages-file-online.html): Recover text, pictures and details; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Lotus Word Pro Document (.lwp)](https://sarafatalamirfan.github.io/AnyDocument/open-lwp-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [Portable Document Format (.pdf)](https://sarafatalamirfan.github.io/AnyDocument/open-pdf-file-online.html): Open and edit; saves as PDF (with your edits), DOCX (text), TXT, PNG page images
+- [XML Paper Specification (.xps)](https://sarafatalamirfan.github.io/AnyDocument/open-xps-file-online.html): Open, read and export; saves as PDF, SVG pages, TXT
+- [OpenXPS Document (.oxps)](https://sarafatalamirfan.github.io/AnyDocument/open-oxps-file-online.html): Open, read and export; saves as PDF, SVG pages, TXT
+- [PostScript (.ps)](https://sarafatalamirfan.github.io/AnyDocument/open-ps-file-online.html): Open and edit; saves as PS source, TXT, HTML
+- [Encapsulated PostScript (.eps)](https://sarafatalamirfan.github.io/AnyDocument/open-eps-file-online.html): Open and edit; saves as EPS source, TXT, HTML
+- [Encapsulated PostScript Interchange (.epsi)](https://sarafatalamirfan.github.io/AnyDocument/open-epsi-file-online.html): Open and edit; saves as EPSI source, TXT, HTML
+- [Adobe Illustrator Artwork (.ai)](https://sarafatalamirfan.github.io/AnyDocument/open-ai-file-online.html): Open and edit; saves as PDF, TXT
+- [DjVu Document (.djvu)](https://sarafatalamirfan.github.io/AnyDocument/open-djvu-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [Plain Text (.txt)](https://sarafatalamirfan.github.io/AnyDocument/open-txt-file-online.html): Open and edit; saves as TXT, TXT, HTML
+- [Markdown (.md)](https://sarafatalamirfan.github.io/AnyDocument/open-md-file-online.html): Open and edit; saves as Markdown, HTML, DOCX, PDF, ODT, EPUB, TXT
+- [LaTeX Source Document (.tex)](https://sarafatalamirfan.github.io/AnyDocument/open-tex-file-online.html): Open and edit; saves as TeX, PDF, DOCX, HTML, TXT
+- [BibTeX Bibliography (.bib)](https://sarafatalamirfan.github.io/AnyDocument/open-bib-file-online.html): Open and edit; saves as BIB, TXT, HTML
+- [Log File (.log)](https://sarafatalamirfan.github.io/AnyDocument/open-log-file-online.html): Open and edit; saves as LOG, TXT, HTML
+- [ASCII Text File (.asc)](https://sarafatalamirfan.github.io/AnyDocument/open-asc-file-online.html): Open and edit; saves as ASC, TXT, HTML
+- [NFO Information File (.nfo)](https://sarafatalamirfan.github.io/AnyDocument/open-nfo-file-online.html): Open and edit; saves as NFO, TXT, HTML
+- [reStructuredText (.rst)](https://sarafatalamirfan.github.io/AnyDocument/open-rst-file-online.html): Open and edit; saves as RST, TXT, HTML
+- [AsciiDoc Document (.adoc)](https://sarafatalamirfan.github.io/AnyDocument/open-adoc-file-online.html): Open and edit; saves as ADOC, TXT, HTML
+- [Org-mode File (.org)](https://sarafatalamirfan.github.io/AnyDocument/open-org-file-online.html): Open and edit; saves as ORG, TXT, HTML
+- [Textile Markup (.textile)](https://sarafatalamirfan.github.io/AnyDocument/open-textile-file-online.html): Open and edit; saves as TEXTILE, TXT, HTML
+- [SubRip Subtitle (.srt)](https://sarafatalamirfan.github.io/AnyDocument/open-srt-file-online.html): Open and edit; saves as SRT, TXT, HTML
+- [WebVTT Subtitle (.vtt)](https://sarafatalamirfan.github.io/AnyDocument/open-vtt-file-online.html): Open and edit; saves as VTT, TXT, HTML
+- [INI Configuration File (.ini)](https://sarafatalamirfan.github.io/AnyDocument/open-ini-file-online.html): Open and edit; saves as INI, TXT, HTML
+- [TOML Configuration File (.toml)](https://sarafatalamirfan.github.io/AnyDocument/open-toml-file-online.html): Open and edit; saves as TOML, TXT, HTML
+- [Configuration File (.cfg)](https://sarafatalamirfan.github.io/AnyDocument/open-cfg-file-online.html): Open and edit; saves as CFG, TXT, HTML
+- [Microsoft Excel Open XML Workbook (.xlsx)](https://sarafatalamirfan.github.io/AnyDocument/open-xlsx-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft Excel 97–2003 Workbook (.xls)](https://sarafatalamirfan.github.io/AnyDocument/open-xls-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft Excel Macro-Enabled Workbook (.xlsm)](https://sarafatalamirfan.github.io/AnyDocument/open-xlsm-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft Excel Binary Workbook (.xlsb)](https://sarafatalamirfan.github.io/AnyDocument/open-xlsb-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft Excel Template (.xltx)](https://sarafatalamirfan.github.io/AnyDocument/open-xltx-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft Excel 97–2003 Template (.xlt)](https://sarafatalamirfan.github.io/AnyDocument/open-xlt-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft Excel Macro-Enabled Template (.xltm)](https://sarafatalamirfan.github.io/AnyDocument/open-xltm-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [OpenDocument Spreadsheet (.ods)](https://sarafatalamirfan.github.io/AnyDocument/open-ods-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [OpenDocument Spreadsheet Template (.ots)](https://sarafatalamirfan.github.io/AnyDocument/open-ots-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Flat OpenDocument Spreadsheet (.fods)](https://sarafatalamirfan.github.io/AnyDocument/open-fods-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Apple Numbers Spreadsheet (.numbers)](https://sarafatalamirfan.github.io/AnyDocument/open-numbers-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, CSV, TSV, JSON, HTML, PDF
+- [Comma-Separated Values (.csv)](https://sarafatalamirfan.github.io/AnyDocument/open-csv-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Tab-Separated Values (.tsv)](https://sarafatalamirfan.github.io/AnyDocument/open-tsv-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Data Interchange Format (.dif)](https://sarafatalamirfan.github.io/AnyDocument/open-dif-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [SYLK Symbolic Link (.slk)](https://sarafatalamirfan.github.io/AnyDocument/open-slk-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [StarOffice / OpenOffice.org 1.x Calc (.sxc)](https://sarafatalamirfan.github.io/AnyDocument/open-sxc-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [WPS Spreadsheets Workbook (.et)](https://sarafatalamirfan.github.io/AnyDocument/open-et-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft PowerPoint Open XML Presentation (.pptx)](https://sarafatalamirfan.github.io/AnyDocument/open-pptx-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint 97–2003 Presentation (.ppt)](https://sarafatalamirfan.github.io/AnyDocument/open-ppt-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint Macro-Enabled Presentation (.pptm)](https://sarafatalamirfan.github.io/AnyDocument/open-pptm-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint Slide Show (.ppsx)](https://sarafatalamirfan.github.io/AnyDocument/open-ppsx-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint 97–2003 Slide Show (.pps)](https://sarafatalamirfan.github.io/AnyDocument/open-pps-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint Macro-Enabled Slide Show (.ppsm)](https://sarafatalamirfan.github.io/AnyDocument/open-ppsm-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint Template (.potx)](https://sarafatalamirfan.github.io/AnyDocument/open-potx-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint 97–2003 Template (.pot)](https://sarafatalamirfan.github.io/AnyDocument/open-pot-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint Macro-Enabled Template (.potm)](https://sarafatalamirfan.github.io/AnyDocument/open-potm-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [OpenDocument Presentation (.odp)](https://sarafatalamirfan.github.io/AnyDocument/open-odp-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [OpenDocument Presentation Template (.otp)](https://sarafatalamirfan.github.io/AnyDocument/open-otp-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Flat OpenDocument Presentation (.fodp)](https://sarafatalamirfan.github.io/AnyDocument/open-fodp-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [StarOffice / OpenOffice.org 1.x Impress (.sxi)](https://sarafatalamirfan.github.io/AnyDocument/open-sxi-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Apple Keynote Presentation (.key)](https://sarafatalamirfan.github.io/AnyDocument/open-key-file-online.html): Recover text, pictures and details; saves as PPTX, PDF, HTML slideshow, TXT
+- [Scribus Document (.sla)](https://sarafatalamirfan.github.io/AnyDocument/open-sla-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [InDesign Markup Language (.idml)](https://sarafatalamirfan.github.io/AnyDocument/open-idml-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Adobe InDesign Document (.indd)](https://sarafatalamirfan.github.io/AnyDocument/open-indd-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [Adobe InDesign Template (.indt)](https://sarafatalamirfan.github.io/AnyDocument/open-indt-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [Microsoft Publisher Document (.pub)](https://sarafatalamirfan.github.io/AnyDocument/open-pub-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [QuarkXPress Document (.qxd)](https://sarafatalamirfan.github.io/AnyDocument/open-qxd-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [QuarkXPress Project (.qxp)](https://sarafatalamirfan.github.io/AnyDocument/open-qxp-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [Adobe PageMaker Document (.pmd)](https://sarafatalamirfan.github.io/AnyDocument/open-pmd-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [EPUB Electronic Publication (.epub)](https://sarafatalamirfan.github.io/AnyDocument/open-epub-file-online.html): Open and edit; saves as EPUB, DOCX, HTML, TXT
+- [Mobipocket eBook (.mobi)](https://sarafatalamirfan.github.io/AnyDocument/open-mobi-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Amazon Kindle eBook (.azw)](https://sarafatalamirfan.github.io/AnyDocument/open-azw-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Amazon Kindle Format 8 (KF8) (.azw3)](https://sarafatalamirfan.github.io/AnyDocument/open-azw3-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Mobipocket / Palm Resource eBook (.prc)](https://sarafatalamirfan.github.io/AnyDocument/open-prc-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Palm Database eBook (PalmDOC) (.pdb)](https://sarafatalamirfan.github.io/AnyDocument/open-pdb-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [FictionBook 2 (.fb2)](https://sarafatalamirfan.github.io/AnyDocument/open-fb2-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Zipped FictionBook (.fbz)](https://sarafatalamirfan.github.io/AnyDocument/open-fbz-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Comic Book ZIP Archive (.cbz)](https://sarafatalamirfan.github.io/AnyDocument/open-cbz-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Microsoft Compiled HTML Help (.chm)](https://sarafatalamirfan.github.io/AnyDocument/open-chm-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [HyperText Markup Language (.html)](https://sarafatalamirfan.github.io/AnyDocument/open-html-file-online.html): Open and edit; saves as HTML, Markdown, DOCX (document mode), TXT
+- [Extensible HTML (.xhtml)](https://sarafatalamirfan.github.io/AnyDocument/open-xhtml-file-online.html): Open and edit; saves as HTML, Markdown, DOCX (document mode), TXT
+- [MHTML Web Archive (.mht)](https://sarafatalamirfan.github.io/AnyDocument/open-mht-file-online.html): Open and edit; saves as HTML, Markdown, DOCX (document mode), TXT
+- [Extensible Markup Language (.xml)](https://sarafatalamirfan.github.io/AnyDocument/open-xml-file-online.html): Open and edit; saves as XML, JSON, YAML, CSV, TXT
+- [Scalable Vector Graphics (.svg)](https://sarafatalamirfan.github.io/AnyDocument/open-svg-file-online.html): Open and edit; saves as SVG, PNG, TXT
+- [JavaScript Object Notation (.json)](https://sarafatalamirfan.github.io/AnyDocument/open-json-file-online.html): Open and edit; saves as JSON, YAML, XML, CSV, XLSX (via spreadsheet), TXT
+- [JSON Lines (.jsonl)](https://sarafatalamirfan.github.io/AnyDocument/open-jsonl-file-online.html): Open and edit; saves as JSONL, TXT, HTML
+- [GeoJSON (.geojson)](https://sarafatalamirfan.github.io/AnyDocument/open-geojson-file-online.html): Open and edit; saves as JSON, YAML, XML, CSV, XLSX (via spreadsheet), TXT
+- [Jupyter Notebook (.ipynb)](https://sarafatalamirfan.github.io/AnyDocument/open-ipynb-file-online.html): Open and edit; saves as JSON, YAML, XML, CSV, XLSX (via spreadsheet), TXT
+- [YAML (.yaml)](https://sarafatalamirfan.github.io/AnyDocument/open-yaml-file-online.html): Open and edit; saves as YAML, JSON, XML, CSV, TXT
+- [Email Message (MIME) (.eml)](https://sarafatalamirfan.github.io/AnyDocument/open-eml-file-online.html): Open and edit; saves as EML, PDF, HTML, TXT, ZIP of attachments
+- [Microsoft Outlook Message (.msg)](https://sarafatalamirfan.github.io/AnyDocument/open-msg-file-online.html): Open, read and export; saves as EML, PDF, HTML, TXT, ZIP of attachments
+- [vCard Contact File (.vcf)](https://sarafatalamirfan.github.io/AnyDocument/open-vcf-file-online.html): Open and edit; saves as VCF, TXT, HTML
+- [iCalendar File (.ics)](https://sarafatalamirfan.github.io/AnyDocument/open-ics-file-online.html): Open and edit; saves as ICS, TXT, HTML
+- [Microsoft OneNote Section (.one)](https://sarafatalamirfan.github.io/AnyDocument/open-one-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [RSS Feed (.rss)](https://sarafatalamirfan.github.io/AnyDocument/open-rss-file-online.html): Open and edit; saves as XML, JSON, YAML, CSV, TXT
+- [OPML Outline (.opml)](https://sarafatalamirfan.github.io/AnyDocument/open-opml-file-online.html): Open and edit; saves as XML, JSON, YAML, CSV, TXT
+- [Apple Property List (.plist)](https://sarafatalamirfan.github.io/AnyDocument/open-plist-file-online.html): Open and edit; saves as XML, JSON, YAML, CSV, TXT
+- [JavaScript Source (.js)](https://sarafatalamirfan.github.io/AnyDocument/open-js-file-online.html): Open and edit; saves as JS, TXT, HTML
+- [TypeScript Source (.ts)](https://sarafatalamirfan.github.io/AnyDocument/open-ts-file-online.html): Open and edit; saves as TS, TXT, HTML
+- [Python Script (.py)](https://sarafatalamirfan.github.io/AnyDocument/open-py-file-online.html): Open and edit; saves as PY, TXT, HTML
+- [Cascading Style Sheets (.css)](https://sarafatalamirfan.github.io/AnyDocument/open-css-file-online.html): Open and edit; saves as CSS, TXT, HTML
+- [SQL Script (.sql)](https://sarafatalamirfan.github.io/AnyDocument/open-sql-file-online.html): Open and edit; saves as SQL, TXT, HTML
+- [Shell Script (.sh)](https://sarafatalamirfan.github.io/AnyDocument/open-sh-file-online.html): Open and edit; saves as SH, TXT, HTML
+- [C / C++ Source (.c)](https://sarafatalamirfan.github.io/AnyDocument/open-c-file-online.html): Open and edit; saves as C, TXT, HTML
+- [Java Source (.java)](https://sarafatalamirfan.github.io/AnyDocument/open-java-file-online.html): Open and edit; saves as JAVA, TXT, HTML
+- [Go Source (.go)](https://sarafatalamirfan.github.io/AnyDocument/open-go-file-online.html): Open and edit; saves as GO, TXT, HTML
+- [Rust Source (.rs)](https://sarafatalamirfan.github.io/AnyDocument/open-rs-file-online.html): Open and edit; saves as RS, TXT, HTML
+- [PHP Script (.php)](https://sarafatalamirfan.github.io/AnyDocument/open-php-file-online.html): Open and edit; saves as PHP, TXT, HTML
+- [Ruby Script (.rb)](https://sarafatalamirfan.github.io/AnyDocument/open-rb-file-online.html): Open and edit; saves as RB, TXT, HTML
+- [Portable Network Graphics (.png)](https://sarafatalamirfan.github.io/AnyDocument/open-png-file-online.html): Open and edit; saves as PNG, JPG, WebP, PDF
+- [JPEG Image (.jpg)](https://sarafatalamirfan.github.io/AnyDocument/open-jpg-file-online.html): Open and edit; saves as PNG, JPG, WebP, PDF
+- [Graphics Interchange Format (.gif)](https://sarafatalamirfan.github.io/AnyDocument/open-gif-file-online.html): Open, read and export; saves as PNG, JPG, WebP, PDF
+- [WebP Image (.webp)](https://sarafatalamirfan.github.io/AnyDocument/open-webp-file-online.html): Open and edit; saves as PNG, JPG, WebP, PDF
+- [Bitmap Image (.bmp)](https://sarafatalamirfan.github.io/AnyDocument/open-bmp-file-online.html): Open and edit; saves as PNG, JPG, WebP, PDF
+
+## Converter pages
+- [Word (DOCX) to PDF](https://sarafatalamirfan.github.io/AnyDocument/docx-to-pdf-converter.html): Text, headings, lists, tables, images and colours carry over. Very complex Word layouts (text boxes, columns) may shift.
+- [Word (DOCX) to ODT](https://sarafatalamirfan.github.io/AnyDocument/docx-to-odt-converter.html): Headings, paragraph styles, bold, italic, colours, lists, tables, links and images carry over.
+- [Word (DOCX) to Markdown](https://sarafatalamirfan.github.io/AnyDocument/docx-to-markdown-converter.html): Headings, emphasis, lists, links, tables and code become Markdown. Colours and fonts are dropped because Markdown has no way to store them.
+- [Word (DOCX) to RTF](https://sarafatalamirfan.github.io/AnyDocument/docx-to-rtf-converter.html): Fonts, sizes, colours, alignment, lists, tables and PNG images carry over.
+- [Word (DOCX) to EPUB](https://sarafatalamirfan.github.io/AnyDocument/docx-to-epub-converter.html): Text, headings, lists, tables and images go into reflowable chapters with a table of contents.
+- [Word (DOCX) to HTML](https://sarafatalamirfan.github.io/AnyDocument/docx-to-html-converter.html): You get one self-contained page with the formatting and images.
+- [Word DOC to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/doc-to-docx-converter.html): Text, paragraphs, tables and pictures are recovered; original fonts and exact layout are simplified.
+- [ODT to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/odt-to-docx-converter.html): Headings, styles, lists, tables, links, footnote markers and images carry over.
+- [RTF to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/rtf-to-docx-converter.html): Fonts, colours, alignment, tables, links and embedded PNG/JPEG pictures carry over.
+- [WPD to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/wpd-to-docx-converter.html): The text is recovered; WordPerfect formatting codes are removed.
+- [HWP to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/hwp-to-docx-converter.html): Korean text and pictures are recovered; complex layout objects are simplified.
+- [Pages to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/pages-to-docx-converter.html): Only text is recovered from Apple's private format, not styles or layout.
+- [PDF to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/pdf-to-docx-converter.html): Each page's text becomes editable paragraphs with page breaks. Layout, fonts and images are not rebuilt, and scanned PDFs without a text layer give no text (there is no OCR).
+- [PDF to PNG](https://sarafatalamirfan.github.io/AnyDocument/pdf-to-png-converter.html): Every page is rendered at twice its normal size and packed into one ZIP file.
+- [PDF to Text](https://sarafatalamirfan.github.io/AnyDocument/pdf-to-txt-converter.html): All selectable text is extracted page by page. Scanned pages without a text layer give no text.
+- [XLSX to CSV](https://sarafatalamirfan.github.io/AnyDocument/xlsx-to-csv-converter.html): Values are exported as displayed, with UTF-8 encoding so accents and non-Latin scripts survive in Excel.
+- [CSV to Excel (XLSX)](https://sarafatalamirfan.github.io/AnyDocument/csv-to-xlsx-converter.html): The delimiter is detected automatically; numbers become real numbers while codes with leading zeros stay as text.
+- [XLS to Excel (XLSX)](https://sarafatalamirfan.github.io/AnyDocument/xls-to-xlsx-converter.html): Values, formulas, number formats, merged cells and column widths carry over.
+- [ODS to Excel (XLSX)](https://sarafatalamirfan.github.io/AnyDocument/ods-to-xlsx-converter.html): Every sheet with its values, formulas, number formats and merges carries over.
+- [XLSX to ODS](https://sarafatalamirfan.github.io/AnyDocument/xlsx-to-ods-converter.html): Every sheet with its values, formulas, number formats and merges carries over.
+- [XLSX to JSON](https://sarafatalamirfan.github.io/AnyDocument/xlsx-to-json-converter.html): Each row becomes one JSON object, ready for scripts and APIs.
+- [Numbers to Excel (XLSX)](https://sarafatalamirfan.github.io/AnyDocument/numbers-to-xlsx-converter.html): Tables become sheets with their values; charts and Numbers styling are not carried over.
+- [PPTX to PDF](https://sarafatalamirfan.github.io/AnyDocument/pptx-to-pdf-converter.html): Text, shapes, pictures, tables, charts and backgrounds are rendered as they look in AnyDocument.
+- [PPT to PowerPoint (PPTX)](https://sarafatalamirfan.github.io/AnyDocument/ppt-to-pptx-converter.html): Slide text and pictures are recovered and rebuilt with simple title and body boxes.
+- [ODP to PowerPoint (PPTX)](https://sarafatalamirfan.github.io/AnyDocument/odp-to-pptx-converter.html): Text frames, shapes, pictures, tables and speaker notes carry over.
+- [Keynote to PowerPoint (PPTX)](https://sarafatalamirfan.github.io/AnyDocument/key-to-pptx-converter.html): You get the stored slide preview, the presentation's pictures and recovered text, not editable Keynote slides.
+- [Markdown to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/markdown-to-docx-converter.html): Headings become real Word heading styles; lists, tables, links, code blocks and images carry over.
+- [Markdown to PDF](https://sarafatalamirfan.github.io/AnyDocument/markdown-to-pdf-converter.html): The rendered preview, including tables and maths, is laid out on A4 pages.
+- [Markdown to HTML](https://sarafatalamirfan.github.io/AnyDocument/markdown-to-html-converter.html): You get a clean standalone page with GitHub-style tables, task lists and maths.
+- [HTML to Markdown](https://sarafatalamirfan.github.io/AnyDocument/html-to-markdown-converter.html): Headings, links, lists, emphasis, tables and code become Markdown; scripts and styles are removed.
+- [HTML to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/html-to-docx-converter.html): Text, headings, lists, tables, links and images carry over; scripts are removed.
+- [JSON to YAML](https://sarafatalamirfan.github.io/AnyDocument/json-to-yaml-converter.html): Nested objects and arrays keep their structure.
+- [YAML to JSON](https://sarafatalamirfan.github.io/AnyDocument/yaml-to-json-converter.html): Anchors and aliases are resolved; multi-document YAML becomes an array.
+- [XML to JSON](https://sarafatalamirfan.github.io/AnyDocument/xml-to-json-converter.html): Attributes become "@name" keys and repeated elements become arrays.
+- [JSON to CSV](https://sarafatalamirfan.github.io/AnyDocument/json-to-csv-converter.html): An array of objects becomes rows, with one column per key; nested values are kept as JSON text.
+- [JSON to XML](https://sarafatalamirfan.github.io/AnyDocument/json-to-xml-converter.html): Keys become elements and arrays become repeated elements.
+- [EPUB to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/epub-to-docx-converter.html): All chapters are joined into one document, with a page break between chapters.
+- [EPUB to Text](https://sarafatalamirfan.github.io/AnyDocument/epub-to-txt-converter.html): All chapters are exported as plain text in reading order.
+- [MOBI to EPUB](https://sarafatalamirfan.github.io/AnyDocument/mobi-to-epub-converter.html): Chapters and pictures carry over. DRM-protected books cannot be opened.
+- [AZW3 to EPUB](https://sarafatalamirfan.github.io/AnyDocument/azw3-to-epub-converter.html): Chapters and pictures carry over. DRM-protected books cannot be opened.
+- [FB2 to EPUB](https://sarafatalamirfan.github.io/AnyDocument/fb2-to-epub-converter.html): Sections become chapters, with the cover, pictures, poems and footnotes.
+- [EML to PDF](https://sarafatalamirfan.github.io/AnyDocument/eml-to-pdf-converter.html): You get the sender, recipients, date, subject and the formatted message body.
+- [Outlook MSG to EML](https://sarafatalamirfan.github.io/AnyDocument/msg-to-eml-converter.html): Sender, recipients, subject, HTML or text body and attachments carry over, so any mail app can open it.
+- [Outlook MSG to PDF](https://sarafatalamirfan.github.io/AnyDocument/msg-to-pdf-converter.html): You get the message header and body as a printable page.
+- [XPS to PDF](https://sarafatalamirfan.github.io/AnyDocument/xps-to-pdf-converter.html): Each page is rendered at high resolution into the PDF.
+- [LaTeX to PDF](https://sarafatalamirfan.github.io/AnyDocument/latex-to-pdf-converter.html): Sections, lists, tables and equations are typeset with KaTeX. Custom packages and macros are approximated, so use a full TeX system for publication.
+- [SVG to PNG](https://sarafatalamirfan.github.io/AnyDocument/svg-to-png-converter.html): The drawing is rendered at up to 1600 pixels wide on a transparent background.
+- [PNG to PDF](https://sarafatalamirfan.github.io/AnyDocument/png-to-pdf-converter.html): The image becomes one PDF page at its own size; rotation and flips you made are applied.
+- [JPG to PDF](https://sarafatalamirfan.github.io/AnyDocument/jpg-to-pdf-converter.html): The photo becomes one PDF page at its own size; rotation and flips you made are applied.
+- [WEBP to PNG](https://sarafatalamirfan.github.io/AnyDocument/webp-to-png-converter.html): Transparency is kept; rotation and flips you made are applied.
+
+## Format details
+
+### .docx — Microsoft Word Open XML Document
+- Made by: Microsoft, Office 2007+
+- What it is: The default Word format since 2007: a ZIP package of XML parts holding text, styles, tables, images and comments.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+
+### .doc — Microsoft Word 97–2003 Binary Document
+- Made by: Microsoft
+- What it is: The older binary Word format used from Word 97 to Word 2003, stored as an OLE compound file.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- Limits: Legacy binary Word files: text, paragraphs, tables and pictures are recovered; original fonts and exact layout are simplified. Save as DOCX to keep editing.
+
+### .docm — Microsoft Word Macro-Enabled Document
+- Made by: Microsoft
+- What it is: A DOCX document that can also carry VBA macros. The content is identical to DOCX; only the macros differ.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- Limits: Macros are never run, for your safety, and saving writes a macro-free file.
+
+### .dotx — Microsoft Word Template
+- Made by: Microsoft
+- What it is: A Word template in Open XML form, used to start new documents with preset styles, layout and boilerplate text.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+
+### .dot — Microsoft Word 97–2003 Template
+- Made by: Microsoft
+- What it is: The legacy binary Word template format that pairs with .doc files.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- Limits: Legacy binary Word files: text, paragraphs, tables and pictures are recovered; original fonts and exact layout are simplified.
+
+### .dotm — Microsoft Word Macro-Enabled Template
+- Made by: Microsoft
+- What it is: A Word template that can include VBA macros.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- Limits: Macros are never run, for your safety, and saving writes a macro-free file.
+
+### .odt — OpenDocument Text
+- Made by: OASIS standard (LibreOffice, OpenOffice, Google Docs)
+- What it is: The ISO-standard open word-processing format used by LibreOffice Writer and Apache OpenOffice, and supported by Google Docs and Word.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+
+### .ott — OpenDocument Text Template
+- Made by: OASIS standard
+- What it is: A template for OpenDocument text files.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+
+### .fodt — Flat OpenDocument Text
+- Made by: OASIS standard
+- What it is: An OpenDocument text file saved as one plain XML file instead of a ZIP package, handy for version control.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+
+### .sxw — StarOffice / OpenOffice.org 1.x Writer
+- Made by: Sun Microsystems
+- What it is: The pre-OpenDocument writer format from StarOffice 6/7 and OpenOffice.org 1.x.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+
+### .rtf — Rich Text Format
+- Made by: Microsoft
+- What it is: A cross-platform text format with formatting written as plain-text control words, readable by almost every word processor.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+
+### .wpd — WordPerfect Document
+- Made by: Corel (originally WordPerfect Corp.)
+- What it is: The native WordPerfect format, still common in legal and government archives.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- Limits: WordPerfect formatting codes are removed; the text is kept.
+
+### .wps — Microsoft Works / WPS Office Document
+- Made by: Microsoft Works or Kingsoft WPS Office
+- What it is: Either a Microsoft Works word-processor file or a WPS Office Writer document, depending on the program that made it.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+
+### .hwp — Hangul Word Processor Document
+- Made by: Hancom
+- What it is: The binary format of Hancom Office Hangul, the standard word processor in South Korean government and schools.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- Limits: Text and pictures are recovered; complex layout objects are simplified. HWP 3.0 files are not supported.
+
+### .hwpx — Hangul OWPML Document
+- Made by: Hancom
+- What it is: The newer XML-based Hangul format (KS X 6101), packaged as a ZIP file.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+
+### .wri — Windows Write Document
+- Made by: Microsoft
+- What it is: Documents from Write, the simple word processor bundled with Windows 1.0–3.11 and NT 3.x.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+
+### .abw — AbiWord Document
+- Made by: AbiSource
+- What it is: The XML-based native format of the free AbiWord word processor.
+- In AnyDocument: Open and edit
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+
+### .pages — Apple Pages Document
+- Made by: Apple
+- What it is: The document format of Apple Pages on Mac, iPhone and iPad, stored in a private compressed format.
+- In AnyDocument: Recover text, pictures and details
+- Can do: See the stored page preview and pictures; Recover the document text and keep editing it as a Word-style document
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- Limits: Pages uses Apple's private format, so only the stored preview, pictures and recoverable text are shown. If the file includes a PDF preview, that opens instead. Export to Word from Pages for full fidelity.
+
+### .lwp — Lotus Word Pro Document
+- Made by: IBM Lotus
+- What it is: Documents from Lotus Word Pro, part of the discontinued Lotus SmartSuite.
+- In AnyDocument: Recover text, pictures and details
+- Can do: See the file's details and embedded pictures; Recover the readable text and continue editing it as a document
+- Saves as: TXT, DOCX (recovered text), ZIP of embedded pictures
+- Limits: Lotus Word Pro files are proprietary: readable text and pictures are recovered.
+
+### .pdf — Portable Document Format
+- Made by: Adobe, now ISO 32000
+- What it is: The universal fixed-layout document format. Variants include PDF/A for archiving and PDF/X for print.
+- In AnyDocument: Open and edit
+- Can do: View the pages and read the document's details; Copy and search its text
+- Saves as: PDF (with your edits), DOCX (text), TXT, PNG page images
+
+### .xps — XML Paper Specification
+- Made by: Microsoft
+- What it is: Microsoft's fixed-layout alternative to PDF, created by the "Microsoft XPS Document Writer" printer.
+- In AnyDocument: Open, read and export
+- Can do: Pages are drawn as sharp vector graphics, using the fonts embedded in the file; View the pages and read the document's details; Copy and search its text
+- Saves as: PDF, SVG pages, TXT
+
+### .oxps — OpenXPS Document
+- Made by: Ecma-388 standard
+- What it is: The standardised version of XPS, the default output of the XPS printer in Windows 8 and later.
+- In AnyDocument: Open, read and export
+- Can do: Pages are drawn as sharp vector graphics, using the fonts embedded in the file; View the pages and read the document's details; Copy and search its text
+- Saves as: PDF, SVG pages, TXT
+
+### .ps — PostScript
+- Made by: Adobe
+- What it is: A page-description programming language used by printers and publishing workflows.
+- In AnyDocument: Open and edit
+- Can do: View the pages and read the document's details; Copy and search its text
+- Saves as: PS source, TXT, HTML
+- Limits: Drawing PostScript needs a full interpreter such as Ghostscript, so AnyDocument shows the source, document details and page text rather than the rendered page.
+
+### .eps — Encapsulated PostScript
+- Made by: Adobe
+- What it is: A single-page PostScript graphic designed to be placed inside other documents, often with a preview image.
+- In AnyDocument: Open and edit
+- Can do: See the document details and the embedded preview image, and read the text painted on the page; View the pages and read the document's details; Copy and search its text
+- Saves as: EPS source, TXT, HTML
+- Limits: The vector drawing itself is not rendered; you get the embedded preview (EPSI or TIFF header), details and text.
+
+### .epsi — Encapsulated PostScript Interchange
+- Made by: Adobe
+- What it is: An EPS file whose preview bitmap is stored as plain hexadecimal text, so any platform can show it.
+- In AnyDocument: Open and edit
+- Can do: View the pages and read the document's details; Copy and search its text
+- Saves as: EPSI source, TXT, HTML
+- Limits: The vector drawing itself is not rendered; the EPSI preview bitmap is shown.
+
+### .ai — Adobe Illustrator Artwork
+- Made by: Adobe
+- What it is: Illustrator files; modern ones are PDF-compatible, older ones are PostScript-based.
+- In AnyDocument: Open and edit
+- Can do: Open PDF-based Illustrator files with the full PDF toolset; Read the source of older PostScript-based files
+- Saves as: PDF, TXT
+
+### .djvu — DjVu Document
+- Made by: AT&T Labs, now Cuminas
+- What it is: A compressed format for scanned books and documents, using wavelet and JB2 compression.
+- In AnyDocument: Recover text, pictures and details
+- Can do: See the file's details and embedded pictures; Recover the readable text and continue editing it as a document; See the structure and page count
+- Saves as: TXT, DOCX (recovered text), ZIP of embedded pictures
+- Limits: DjVu pages use IW44 and JB2 compression that browsers cannot decode, so AnyDocument shows the document structure only. Convert to PDF in DjView first for full reading.
+
+### .txt — Plain Text
+- Made by: —
+- What it is: Unformatted text in ASCII or Unicode, the simplest and most portable document format.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: TXT, TXT, HTML
+
+### .md — Markdown
+- Made by: John Gruber, 2004; CommonMark / GitHub Flavored Markdown
+- What it is: Plain text with light formatting symbols (# headings, **bold**, - lists) that converts cleanly to HTML. Also saved as .markdown.
+- In AnyDocument: Open and edit
+- Can do: See a live preview with GitHub-style tables, task lists and maths (KaTeX) as you type; Use toolbar buttons for headings, lists, links, images, code blocks and tables; Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: Markdown, HTML, DOCX, PDF, ODT, EPUB, TXT
+
+### .tex — LaTeX Source Document
+- Made by: Leslie Lamport, built on Donald Knuth's TeX
+- What it is: The source format for LaTeX, the standard typesetting system for mathematics, science and academic papers. Also saved as .latex.
+- In AnyDocument: Open and edit
+- Can do: See a typeset preview of sections, lists, tables and equations (KaTeX) as you type; Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: TeX, PDF, DOCX, HTML, TXT
+
+### .bib — BibTeX Bibliography
+- Made by: Oren Patashnik
+- What it is: A plain-text database of references used with LaTeX.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: BIB, TXT, HTML
+
+### .log — Log File
+- Made by: —
+- What it is: Plain-text records written by applications, servers and operating systems, usually one timestamped event per line.
+- In AnyDocument: Open and edit
+- Can do: Filter lines by text or by level (errors, warnings, info, debug) and see counts for each level; Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: LOG, TXT, HTML
+
+### .asc — ASCII Text File
+- Made by: —
+- What it is: Plain ASCII text; also used for ASCII-armoured PGP keys and signatures.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: ASC, TXT, HTML
+
+### .nfo — NFO Information File
+- Made by: —
+- What it is: Plain-text "info" files that often contain ASCII art drawn with the old IBM PC (code page 437) character set.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: NFO, TXT, HTML
+
+### .rst — reStructuredText
+- Made by: Python Docutils
+- What it is: A plain-text markup language used for Python documentation and Sphinx sites.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: RST, TXT, HTML
+
+### .adoc — AsciiDoc Document
+- Made by: AsciiDoc / Asciidoctor
+- What it is: A plain-text markup language for technical documentation and books.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: ADOC, TXT, HTML
+
+### .org — Org-mode File
+- Made by: Emacs Org mode
+- What it is: Outlines, notes, to-do lists and documents written in Emacs Org-mode markup.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: ORG, TXT, HTML
+
+### .textile — Textile Markup
+- Made by: Dean Allen
+- What it is: A lightweight markup language used by some wikis and content systems.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: TEXTILE, TXT, HTML
+
+### .srt — SubRip Subtitle
+- Made by: SubRip
+- What it is: The most common subtitle format: numbered cues with start and end times and text.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: SRT, TXT, HTML
+
+### .vtt — WebVTT Subtitle
+- Made by: W3C
+- What it is: The web standard subtitle and caption format used by HTML5 video.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: VTT, TXT, HTML
+
+### .ini — INI Configuration File
+- Made by: —
+- What it is: Settings files organised in [sections] with key=value pairs.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: INI, TXT, HTML
+
+### .toml — TOML Configuration File
+- Made by: Tom Preston-Werner
+- What it is: "Tom's Obvious Minimal Language", a readable configuration format used by Rust, Python and many tools.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: TOML, TXT, HTML
+
+### .cfg — Configuration File
+- Made by: —
+- What it is: A generic settings file, usually plain text in INI-like or key=value form.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Saves as: CFG, TXT, HTML
+
+### .xlsx — Microsoft Excel Open XML Workbook
+- Made by: Microsoft, Office 2007+
+- What it is: The default Excel format: a ZIP package of XML sheets with values, formulas, formats and charts.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- Limits: Exports keep values, formulas, number formats, merged cells and column widths, but not cell colours or bold.
+
+### .xls — Microsoft Excel 97–2003 Workbook
+- Made by: Microsoft
+- What it is: The legacy binary Excel format (BIFF8) used before Excel 2007.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- Limits: Exports keep values, formulas, number formats, merged cells and column widths, but not cell colours or bold.
+
+### .xlsm — Microsoft Excel Macro-Enabled Workbook
+- Made by: Microsoft
+- What it is: An XLSX workbook that can also contain VBA macros.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- Limits: Macros (VBA) are never run; values, formulas and formats open normally. Saving writes a macro-free workbook.
+
+### .xlsb — Microsoft Excel Binary Workbook
+- Made by: Microsoft
+- What it is: A binary-encoded Excel 2007+ workbook that opens and saves faster for very large data.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+
+### .xltx — Microsoft Excel Template
+- Made by: Microsoft
+- What it is: An Excel template used to start new workbooks.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+
+### .xlt — Microsoft Excel 97–2003 Template
+- Made by: Microsoft
+- What it is: The legacy binary Excel template format.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+
+### .xltm — Microsoft Excel Macro-Enabled Template
+- Made by: Microsoft
+- What it is: An Excel template that can contain VBA macros.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- Limits: Macros (VBA) are never run; saving writes a macro-free workbook.
+
+### .ods — OpenDocument Spreadsheet
+- Made by: OASIS standard
+- What it is: The ISO-standard open spreadsheet format of LibreOffice Calc and Apache OpenOffice.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- Limits: Exports keep values, formulas, number formats, merged cells and column widths, but not cell colours or bold.
+
+### .ots — OpenDocument Spreadsheet Template
+- Made by: OASIS standard
+- What it is: A template for OpenDocument spreadsheets.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+
+### .fods — Flat OpenDocument Spreadsheet
+- Made by: OASIS standard
+- What it is: An OpenDocument spreadsheet stored as a single XML file.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+
+### .numbers — Apple Numbers Spreadsheet
+- Made by: Apple
+- What it is: The spreadsheet format of Apple Numbers on Mac, iPhone and iPad.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, CSV, TSV, JSON, HTML, PDF
+- Limits: Tables open as editable sheets; charts and Numbers styling are not carried over.
+
+### .csv — Comma-Separated Values
+- Made by: RFC 4180
+- What it is: Plain-text tables with one record per line and fields separated by commas (or semicolons in many regions).
+- In AnyDocument: Open and edit
+- Can do: The delimiter (comma, semicolon, tab or pipe) is detected automatically and leading zeros are kept; Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+
+### .tsv — Tab-Separated Values
+- Made by: —
+- What it is: Plain-text tables with fields separated by tab characters, common for data exports.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+
+### .dif — Data Interchange Format
+- Made by: Software Arts (VisiCalc)
+- What it is: An early spreadsheet exchange format from the VisiCalc era.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+
+### .slk — SYLK Symbolic Link
+- Made by: Microsoft
+- What it is: A text-based spreadsheet exchange format from Multiplan and early Excel.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+
+### .sxc — StarOffice / OpenOffice.org 1.x Calc
+- Made by: Sun Microsystems
+- What it is: The pre-OpenDocument spreadsheet format of StarOffice and OpenOffice.org 1.x.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+
+### .et — WPS Spreadsheets Workbook
+- Made by: Kingsoft WPS Office
+- What it is: The native spreadsheet format of WPS Office.
+- In AnyDocument: Open and edit
+- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+
+### .pptx — Microsoft PowerPoint Open XML Presentation
+- Made by: Microsoft, Office 2007+
+- What it is: The default PowerPoint format: slides, layouts, themes, notes and media in a ZIP package of XML parts.
+- In AnyDocument: Open and edit
+- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+
+### .ppt — Microsoft PowerPoint 97–2003 Presentation
+- Made by: Microsoft
+- What it is: The legacy binary PowerPoint format used before PowerPoint 2007.
+- In AnyDocument: Open and edit
+- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- Limits: Legacy PowerPoint files: slide text and pictures are recovered and rebuilt with simple title and body boxes.
+
+### .pptm — Microsoft PowerPoint Macro-Enabled Presentation
+- Made by: Microsoft
+- What it is: A PPTX presentation that can contain VBA macros.
+- In AnyDocument: Open and edit
+- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- Limits: Macros are never run; slides open normally.
+
+### .ppsx — Microsoft PowerPoint Slide Show
+- Made by: Microsoft
+- What it is: A PPTX file set to open straight into slideshow mode.
+- In AnyDocument: Open and edit
+- Can do: The file opens straight into the full-screen slideshow, just like in PowerPoint; See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+
+### .pps — Microsoft PowerPoint 97–2003 Slide Show
+- Made by: Microsoft
+- What it is: The legacy binary slide-show format that opens directly into presentation mode.
+- In AnyDocument: Open and edit
+- Can do: The file opens straight into the full-screen slideshow, just like in PowerPoint; See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- Limits: Legacy PowerPoint shows: slide text and pictures are recovered and rebuilt with simple title and body boxes.
+
+### .ppsm — Microsoft PowerPoint Macro-Enabled Slide Show
+- Made by: Microsoft
+- What it is: A macro-enabled slide show that opens straight into presentation mode.
+- In AnyDocument: Open and edit
+- Can do: The file opens straight into the full-screen slideshow, just like in PowerPoint; See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- Limits: Macros are never run; slides open normally.
+
+### .potx — Microsoft PowerPoint Template
+- Made by: Microsoft
+- What it is: A PowerPoint template with themes, layouts and placeholder slides.
+- In AnyDocument: Open and edit
+- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+
+### .pot — Microsoft PowerPoint 97–2003 Template
+- Made by: Microsoft
+- What it is: The legacy binary PowerPoint template format.
+- In AnyDocument: Open and edit
+- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- Limits: Legacy PowerPoint templates: slide text and pictures are recovered.
+
+### .potm — Microsoft PowerPoint Macro-Enabled Template
+- Made by: Microsoft
+- What it is: A PowerPoint template that can contain VBA macros.
+- In AnyDocument: Open and edit
+- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- Limits: Macros are never run; slides open normally.
+
+### .odp — OpenDocument Presentation
+- Made by: OASIS standard
+- What it is: The ISO-standard open presentation format of LibreOffice Impress and Apache OpenOffice.
+- In AnyDocument: Open and edit
+- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+
+### .otp — OpenDocument Presentation Template
+- Made by: OASIS standard
+- What it is: A template for OpenDocument presentations.
+- In AnyDocument: Open and edit
+- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+
+### .fodp — Flat OpenDocument Presentation
+- Made by: OASIS standard
+- What it is: An OpenDocument presentation stored as one XML file.
+- In AnyDocument: Open and edit
+- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+
+### .sxi — StarOffice / OpenOffice.org 1.x Impress
+- Made by: Sun Microsystems
+- What it is: The pre-OpenDocument presentation format of StarOffice and OpenOffice.org 1.x.
+- In AnyDocument: Open and edit
+- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+
+### .key — Apple Keynote Presentation
+- Made by: Apple
+- What it is: The presentation format of Apple Keynote, stored in a private compressed format.
+- In AnyDocument: Recover text, pictures and details
+- Can do: See the stored slide preview and every picture as slides; Read recovered slide text; Export as PowerPoint or PDF
+- Saves as: PPTX, PDF, HTML slideshow, TXT
+- Limits: Keynote uses Apple's private format, so you get the stored slide preview, the presentation's pictures and recovered text. Export to PowerPoint from Keynote for full fidelity.
+
+### .sla — Scribus Document
+- Made by: Scribus open-source project
+- What it is: The XML-based format of Scribus, the free desktop-publishing program.
+- In AnyDocument: Open and edit
+- Can do: Scribus pages open as editable frames you can move, resize and export; See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+
+### .idml — InDesign Markup Language
+- Made by: Adobe
+- What it is: An XML package exported from Adobe InDesign for exchange between versions and tools.
+- In AnyDocument: Open and edit
+- Can do: Story text from every InDesign spread opens as an editable document; Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+
+### .indd — Adobe InDesign Document
+- Made by: Adobe
+- What it is: The native, proprietary layout format of Adobe InDesign, used for magazines, books and brochures.
+- In AnyDocument: Recover text, pictures and details
+- Can do: See the file's details and embedded pictures; Recover the readable text and continue editing it as a document
+- Saves as: TXT, DOCX (recovered text), ZIP of embedded pictures
+- Limits: InDesign files are proprietary: you get stored page thumbnails, metadata and recovered story text. Export IDML or PDF from InDesign for full layout.
+
+### .indt — Adobe InDesign Template
+- Made by: Adobe
+- What it is: An InDesign template file.
+- In AnyDocument: Recover text, pictures and details
+- Can do: See the file's details and embedded pictures; Recover the readable text and continue editing it as a document
+- Saves as: TXT, DOCX (recovered text), ZIP of embedded pictures
+- Limits: InDesign templates are proprietary: you get thumbnails, metadata and recovered text.
+
+### .pub — Microsoft Publisher Document
+- Made by: Microsoft
+- What it is: The format of Microsoft Publisher, used for flyers, newsletters and cards.
+- In AnyDocument: Recover text, pictures and details
+- Can do: See the file's details and embedded pictures; Recover the readable text and continue editing it as a document
+- Saves as: TXT, DOCX (recovered text), ZIP of embedded pictures
+- Limits: Publisher files are proprietary: text and pictures are recovered, not the layout.
+
+### .qxd — QuarkXPress Document
+- Made by: Quark
+- What it is: Layout documents from QuarkXPress (version 3 to 9).
+- In AnyDocument: Recover text, pictures and details
+- Can do: See the file's details and embedded pictures; Recover the readable text and continue editing it as a document
+- Saves as: TXT, DOCX (recovered text), ZIP of embedded pictures
+- Limits: QuarkXPress files are proprietary: readable text and embedded pictures are recovered.
+
+### .qxp — QuarkXPress Project
+- Made by: Quark
+- What it is: Project files from QuarkXPress 6 and later.
+- In AnyDocument: Recover text, pictures and details
+- Can do: See the file's details and embedded pictures; Recover the readable text and continue editing it as a document
+- Saves as: TXT, DOCX (recovered text), ZIP of embedded pictures
+- Limits: QuarkXPress files are proprietary: readable text and embedded pictures are recovered.
+
+### .pmd — Adobe PageMaker Document
+- Made by: Aldus, later Adobe
+- What it is: Layout files from PageMaker, the program that started desktop publishing; discontinued in 2004.
+- In AnyDocument: Recover text, pictures and details
+- Can do: See the file's details and embedded pictures; Recover the readable text and continue editing it as a document
+- Saves as: TXT, DOCX (recovered text), ZIP of embedded pictures
+- Limits: PageMaker files are proprietary: readable text and embedded pictures are recovered.
+
+### .epub — EPUB Electronic Publication
+- Made by: W3C (formerly IDPF)
+- What it is: The open eBook standard used by Apple Books, Kobo, Google Play Books and most e-readers: reflowable XHTML chapters in a ZIP package.
+- In AnyDocument: Open and edit
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Saves as: EPUB, DOCX, HTML, TXT
+
+### .mobi — Mobipocket eBook
+- Made by: Mobipocket, later Amazon
+- What it is: The original Kindle-compatible eBook format, based on the PalmDOC database layout.
+- In AnyDocument: Open, read and export
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Saves as: EPUB, DOCX, HTML, TXT
+- Limits: DRM-protected books cannot be opened.
+
+### .azw — Amazon Kindle eBook
+- Made by: Amazon
+- What it is: Kindle books in Mobipocket-based form, often protected with DRM.
+- In AnyDocument: Open, read and export
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Saves as: EPUB, DOCX, HTML, TXT
+- Limits: Most purchased AZW books are DRM-protected and cannot be opened; DRM-free files open normally.
+
+### .azw3 — Amazon Kindle Format 8 (KF8)
+- Made by: Amazon
+- What it is: The newer Kindle format with HTML5 and CSS3 styling.
+- In AnyDocument: Open, read and export
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Saves as: EPUB, DOCX, HTML, TXT
+- Limits: DRM-protected books cannot be opened; DRM-free KF8 files open normally.
+
+### .prc — Mobipocket / Palm Resource eBook
+- Made by: Mobipocket
+- What it is: Mobipocket books saved with the .prc extension, identical in structure to MOBI.
+- In AnyDocument: Open, read and export
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Saves as: EPUB, DOCX, HTML, TXT
+
+### .pdb — Palm Database eBook (PalmDOC)
+- Made by: Palm, Inc.
+- What it is: PalmDOC and eReader books from Palm OS devices.
+- In AnyDocument: Open, read and export
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Saves as: EPUB, DOCX, HTML, TXT
+
+### .fb2 — FictionBook 2
+- Made by: FictionBook community
+- What it is: An XML eBook format that is very popular in Russia and Eastern Europe.
+- In AnyDocument: Open, read and export
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Saves as: EPUB, DOCX, HTML, TXT
+
+### .fbz — Zipped FictionBook
+- Made by: FictionBook community
+- What it is: A FictionBook file compressed in a ZIP archive (also .fb2.zip).
+- In AnyDocument: Open, read and export
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Saves as: EPUB, DOCX, HTML, TXT
+
+### .cbz — Comic Book ZIP Archive
+- Made by: —
+- What it is: Comic books stored as numbered images inside a ZIP file.
+- In AnyDocument: Open, read and export
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Saves as: EPUB, DOCX, HTML, TXT
+
+### .chm — Microsoft Compiled HTML Help
+- Made by: Microsoft
+- What it is: The Windows help-file format: HTML pages compiled and compressed into one file.
+- In AnyDocument: Recover text, pictures and details
+- Can do: See the file's details and embedded pictures; Recover the readable text and continue editing it as a document
+- Saves as: TXT, DOCX (recovered text), ZIP of embedded pictures
+- Limits: CHM content is LZX-compressed, which AnyDocument cannot unpack in the browser; you get the list of help pages and any readable text.
+
+### .html — HyperText Markup Language
+- Made by: W3C / WHATWG
+- What it is: The language of web pages. Also saved as .htm.
+- In AnyDocument: Open and edit
+- Can do: Preview the page safely, switch scripts on or off, and edit the preview visually; Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: HTML, Markdown, DOCX (document mode), TXT
+
+### .xhtml — Extensible HTML
+- Made by: W3C
+- What it is: HTML written with strict XML syntax; also the chapter format inside EPUB books.
+- In AnyDocument: Open and edit
+- Can do: Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: HTML, Markdown, DOCX (document mode), TXT
+
+### .mht — MHTML Web Archive
+- Made by: IETF RFC 2557
+- What it is: A complete web page with its images saved in one MIME file (also .mhtml).
+- In AnyDocument: Open and edit
+- Can do: Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: HTML, Markdown, DOCX (document mode), TXT
+
+### .xml — Extensible Markup Language
+- Made by: W3C
+- What it is: A general-purpose structured data format used for configuration, feeds, documents and data exchange.
+- In AnyDocument: Open and edit
+- Can do: Explore a collapsible tree view and run XPath queries; Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: XML, JSON, YAML, CSV, TXT
+
+### .svg — Scalable Vector Graphics
+- Made by: W3C
+- What it is: An XML-based vector image format that stays sharp at any size.
+- In AnyDocument: Open and edit
+- Can do: See the image live while you edit its code, and export it as PNG; Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: SVG, PNG, TXT
+
+### .json — JavaScript Object Notation
+- Made by: Douglas Crockford, ECMA-404 / RFC 8259
+- What it is: The most common data-exchange format for web APIs and configuration.
+- In AnyDocument: Open and edit
+- Can do: Explore a collapsible tree view, sort keys and turn arrays of records into a spreadsheet; Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: JSON, YAML, XML, CSV, XLSX (via spreadsheet), TXT
+
+### .jsonl — JSON Lines
+- Made by: —
+- What it is: One JSON object per line, used for logs, datasets and machine-learning data (also .ndjson).
+- In AnyDocument: Open and edit
+- Can do: Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: JSONL, TXT, HTML
+
+### .geojson — GeoJSON
+- Made by: IETF RFC 7946
+- What it is: JSON for geographic features such as points, lines and polygons.
+- In AnyDocument: Open and edit
+- Can do: Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: JSON, YAML, XML, CSV, XLSX (via spreadsheet), TXT
+
+### .ipynb — Jupyter Notebook
+- Made by: Project Jupyter
+- What it is: Interactive notebooks stored as JSON with code cells, outputs and Markdown.
+- In AnyDocument: Open and edit
+- Can do: Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: JSON, YAML, XML, CSV, XLSX (via spreadsheet), TXT
+
+### .yaml — YAML
+- Made by: yaml.org
+- What it is: A human-friendly data format used for configuration in Docker, Kubernetes, GitHub Actions and more. Also saved as .yml.
+- In AnyDocument: Open and edit
+- Can do: Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: YAML, JSON, XML, CSV, TXT
+
+### .eml — Email Message (MIME)
+- Made by: IETF RFC 5322
+- What it is: A single email saved in standard MIME form, with headers, body and attachments. Created by Outlook, Thunderbird, Apple Mail and Gmail downloads.
+- In AnyDocument: Open and edit
+- Can do: Read the message with its headers and inline images, open or download attachments, reply, reply all, forward and compose new messages; Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: EML, PDF, HTML, TXT, ZIP of attachments
+
+### .msg — Microsoft Outlook Message
+- Made by: Microsoft
+- What it is: An email, appointment or contact saved from Microsoft Outlook in OLE compound-file form.
+- In AnyDocument: Open, read and export
+- Can do: Read the message, sender, recipients and date, open or download attachments, and reply or forward as a new .eml; Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: EML, PDF, HTML, TXT, ZIP of attachments
+- Limits: Rich-text bodies are converted to readable formatting; Outlook-only items such as voting buttons are not shown.
+
+### .vcf — vCard Contact File
+- Made by: IETF RFC 6350
+- What it is: Electronic business cards used to exchange contacts between phones and email apps.
+- In AnyDocument: Open and edit
+- Can do: See every contact as a card with phone numbers, emails, company and address; Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: VCF, TXT, HTML
+
+### .ics — iCalendar File
+- Made by: IETF RFC 5545
+- What it is: Calendar events and invitations used by Google Calendar, Outlook and Apple Calendar.
+- In AnyDocument: Open and edit
+- Can do: See every event as a card with date, time, location and description; Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: ICS, TXT, HTML
+
+### .one — Microsoft OneNote Section
+- Made by: Microsoft
+- What it is: A section of a OneNote notebook stored in Microsoft's revision-store format.
+- In AnyDocument: Recover text, pictures and details
+- Can do: See the file's details and embedded pictures; Recover the readable text and continue editing it as a document
+- Saves as: TXT, DOCX (recovered text), ZIP of embedded pictures
+- Limits: OneNote sections use Microsoft's revision-store format: the notes' text and pictures are recovered.
+
+### .rss — RSS Feed
+- Made by: RSS Advisory Board
+- What it is: An XML news or podcast feed listing recent items.
+- In AnyDocument: Open and edit
+- Can do: Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: XML, JSON, YAML, CSV, TXT
+
+### .opml — OPML Outline
+- Made by: UserLand Software
+- What it is: An XML outline format mostly used to export and import feed subscriptions.
+- In AnyDocument: Open and edit
+- Can do: Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: XML, JSON, YAML, CSV, TXT
+
+### .plist — Apple Property List
+- Made by: Apple
+- What it is: Settings and data files used by macOS and iOS, often in XML form.
+- In AnyDocument: Open and edit
+- Can do: Edit the source with syntax highlighting next to a live preview or tree view; Validate, format and minify, and convert between JSON, YAML, XML and CSV
+- Saves as: XML, JSON, YAML, CSV, TXT
+
+### .js — JavaScript Source
+- Made by: Ecma International (ECMAScript)
+- What it is: Source code for JavaScript, the programming language of the web.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, folding and bracket matching; Find & replace with regular expressions and transform text
+- Saves as: JS, TXT, HTML
+
+### .ts — TypeScript Source
+- Made by: Microsoft
+- What it is: JavaScript with type annotations.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, folding and bracket matching; Find & replace with regular expressions and transform text
+- Saves as: TS, TXT, HTML
+
+### .py — Python Script
+- Made by: Python Software Foundation
+- What it is: Source code for the Python programming language.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, folding and bracket matching; Find & replace with regular expressions and transform text
+- Saves as: PY, TXT, HTML
+
+### .css — Cascading Style Sheets
+- Made by: W3C
+- What it is: Style rules that control how web pages look.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, folding and bracket matching; Find & replace with regular expressions and transform text
+- Saves as: CSS, TXT, HTML
+
+### .sql — SQL Script
+- Made by: ISO/IEC 9075
+- What it is: Database queries and schema definitions written in SQL.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, folding and bracket matching; Find & replace with regular expressions and transform text
+- Saves as: SQL, TXT, HTML
+
+### .sh — Shell Script
+- Made by: —
+- What it is: Command scripts for Bash, Zsh and other Unix shells.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, folding and bracket matching; Find & replace with regular expressions and transform text
+- Saves as: SH, TXT, HTML
+
+### .c — C / C++ Source
+- Made by: ISO/IEC 9899 & 14882
+- What it is: Source code for the C and C++ programming languages (.c, .h, .cpp).
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, folding and bracket matching; Find & replace with regular expressions and transform text
+- Saves as: C, TXT, HTML
+
+### .java — Java Source
+- Made by: Oracle
+- What it is: Source code for the Java programming language.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, folding and bracket matching; Find & replace with regular expressions and transform text
+- Saves as: JAVA, TXT, HTML
+
+### .go — Go Source
+- Made by: Google
+- What it is: Source code for the Go programming language.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, folding and bracket matching; Find & replace with regular expressions and transform text
+- Saves as: GO, TXT, HTML
+
+### .rs — Rust Source
+- Made by: Rust Foundation
+- What it is: Source code for the Rust programming language.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, folding and bracket matching; Find & replace with regular expressions and transform text
+- Saves as: RS, TXT, HTML
+
+### .php — PHP Script
+- Made by: The PHP Group
+- What it is: Server-side scripts written in PHP.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, folding and bracket matching; Find & replace with regular expressions and transform text
+- Saves as: PHP, TXT, HTML
+
+### .rb — Ruby Script
+- Made by: Yukihiro Matsumoto
+- What it is: Source code for the Ruby programming language.
+- In AnyDocument: Open and edit
+- Can do: Edit with syntax highlighting, line numbers, folding and bracket matching; Find & replace with regular expressions and transform text
+- Saves as: RB, TXT, HTML
+
+### .png — Portable Network Graphics
+- Made by: W3C / ISO 15948
+- What it is: A lossless image format with transparency, ideal for screenshots and graphics.
+- In AnyDocument: Open and edit
+- Can do: View with zoom and fit-to-screen; Rotate and flip, then save as PNG, JPG, WebP or PDF
+- Saves as: PNG, JPG, WebP, PDF
+
+### .jpg — JPEG Image
+- Made by: Joint Photographic Experts Group
+- What it is: The most common photo format, using lossy compression (also .jpeg).
+- In AnyDocument: Open and edit
+- Can do: View with zoom and fit-to-screen; Rotate and flip, then save as PNG, JPG, WebP or PDF
+- Saves as: PNG, JPG, WebP, PDF
+
+### .gif — Graphics Interchange Format
+- Made by: CompuServe
+- What it is: A 256-colour image format that also supports simple animation.
+- In AnyDocument: Open, read and export
+- Can do: View with zoom and fit-to-screen; Rotate and flip, then save as PNG, JPG, WebP or PDF
+- Saves as: PNG, JPG, WebP, PDF
+
+### .webp — WebP Image
+- Made by: Google
+- What it is: A modern web image format with smaller files than JPEG and PNG.
+- In AnyDocument: Open and edit
+- Can do: View with zoom and fit-to-screen; Rotate and flip, then save as PNG, JPG, WebP or PDF
+- Saves as: PNG, JPG, WebP, PDF
+
+### .bmp — Bitmap Image
+- Made by: Microsoft
+- What it is: An uncompressed Windows image format.
+- In AnyDocument: Open and edit
+- Can do: View with zoom and fit-to-screen; Rotate and flip, then save as PNG, JPG, WebP or PDF
+- Saves as: PNG, JPG, WebP, PDF
+
+## Converter details
+
+### Word (DOCX) to PDF
+- How: Open the DOCX, then choose Save / Export ▸ PDF. Pages follow your paper size, orientation and margins.
+- What carries over: Text, headings, lists, tables, images and colours carry over. Very complex Word layouts (text boxes, columns) may shift.
+
+### Word (DOCX) to ODT
+- How: Open the DOCX and choose Save / Export ▸ OpenDocument text (.odt).
+- What carries over: Headings, paragraph styles, bold, italic, colours, lists, tables, links and images carry over.
+
+### Word (DOCX) to Markdown
+- How: Open the DOCX and choose Save / Export ▸ Markdown (.md).
+- What carries over: Headings, emphasis, lists, links, tables and code become Markdown. Colours and fonts are dropped because Markdown has no way to store them.
+
+### Word (DOCX) to RTF
+- How: Open the DOCX and choose Save / Export ▸ Rich Text Format (.rtf).
+- What carries over: Fonts, sizes, colours, alignment, lists, tables and PNG images carry over.
+
+### Word (DOCX) to EPUB
+- How: Open the DOCX and choose Save / Export ▸ EPUB eBook. Each Heading 1 starts a new chapter.
+- What carries over: Text, headings, lists, tables and images go into reflowable chapters with a table of contents.
+
+### Word (DOCX) to HTML
+- How: Open the DOCX and choose Save / Export ▸ Web page (.html).
+- What carries over: You get one self-contained page with the formatting and images.
+
+### Word DOC to Word (DOCX)
+- How: Open the old .doc file and choose Save / Export ▸ Word document (.docx).
+- What carries over: Text, paragraphs, tables and pictures are recovered; original fonts and exact layout are simplified.
+
+### ODT to Word (DOCX)
+- How: Open the ODT and choose Save / Export ▸ Word document (.docx).
+- What carries over: Headings, styles, lists, tables, links, footnote markers and images carry over.
+
+### RTF to Word (DOCX)
+- How: Open the RTF and choose Save / Export ▸ Word document (.docx).
+- What carries over: Fonts, colours, alignment, tables, links and embedded PNG/JPEG pictures carry over.
+
+### WPD to Word (DOCX)
+- How: Open the WordPerfect file and choose Save / Export ▸ Word document (.docx).
+- What carries over: The text is recovered; WordPerfect formatting codes are removed.
+
+### HWP to Word (DOCX)
+- How: Open the Hangul file and choose Save / Export ▸ Word document (.docx).
+- What carries over: Korean text and pictures are recovered; complex layout objects are simplified.
+
+### Pages to Word (DOCX)
+- How: Open the .pages file. If it contains a PDF preview, that opens; otherwise the recovered text opens as a document you can export as DOCX.
+- What carries over: Only text is recovered from Apple's private format, not styles or layout.
+
+### PDF to Word (DOCX)
+- How: Open the PDF and choose Save / Export ▸ Word document — text (.docx).
+- What carries over: Each page's text becomes editable paragraphs with page breaks. Layout, fonts and images are not rebuilt, and scanned PDFs without a text layer give no text (there is no OCR).
+
+### PDF to PNG
+- How: Open the PDF and choose Save / Export ▸ Pages as PNG images (.zip).
+- What carries over: Every page is rendered at twice its normal size and packed into one ZIP file.
+
+### PDF to Text
+- How: Open the PDF and choose Save / Export ▸ Plain text (.txt).
+- What carries over: All selectable text is extracted page by page. Scanned pages without a text layer give no text.
+
+### XLSX to CSV
+- How: Open the workbook, pick the sheet you need and choose Save / Export ▸ CSV.
+- What carries over: Values are exported as displayed, with UTF-8 encoding so accents and non-Latin scripts survive in Excel.
+
+### CSV to Excel (XLSX)
+- How: Open the CSV and choose Save / Export ▸ Excel workbook (.xlsx).
+- What carries over: The delimiter is detected automatically; numbers become real numbers while codes with leading zeros stay as text.
+
+### XLS to Excel (XLSX)
+- How: Open the old .xls workbook and choose Save / Export ▸ Excel workbook (.xlsx).
+- What carries over: Values, formulas, number formats, merged cells and column widths carry over.
+
+### ODS to Excel (XLSX)
+- How: Open the ODS and choose Save / Export ▸ Excel workbook (.xlsx).
+- What carries over: Every sheet with its values, formulas, number formats and merges carries over.
+
+### XLSX to ODS
+- How: Open the XLSX and choose Save / Export ▸ OpenDocument spreadsheet (.ods).
+- What carries over: Every sheet with its values, formulas, number formats and merges carries over.
+
+### XLSX to JSON
+- How: Open the workbook and choose Save / Export ▸ JSON rows. The first row becomes the property names.
+- What carries over: Each row becomes one JSON object, ready for scripts and APIs.
+
+### Numbers to Excel (XLSX)
+- How: Open the .numbers file and choose Save / Export ▸ Excel workbook (.xlsx).
+- What carries over: Tables become sheets with their values; charts and Numbers styling are not carried over.
+
+### PPTX to PDF
+- How: Open the presentation and choose Save / Export ▸ PDF. Each slide becomes one page at the slide's own size.
+- What carries over: Text, shapes, pictures, tables, charts and backgrounds are rendered as they look in AnyDocument.
+
+### PPT to PowerPoint (PPTX)
+- How: Open the old .ppt file and choose Save / Export ▸ PowerPoint (.pptx).
+- What carries over: Slide text and pictures are recovered and rebuilt with simple title and body boxes.
+
+### ODP to PowerPoint (PPTX)
+- How: Open the ODP and choose Save / Export ▸ PowerPoint (.pptx).
+- What carries over: Text frames, shapes, pictures, tables and speaker notes carry over.
+
+### Keynote to PowerPoint (PPTX)
+- How: Open the .key file and choose Save / Export ▸ PowerPoint (.pptx).
+- What carries over: You get the stored slide preview, the presentation's pictures and recovered text, not editable Keynote slides.
+
+### Markdown to Word (DOCX)
+- How: Open or write the Markdown and choose Save / Export ▸ Word document (.docx).
+- What carries over: Headings become real Word heading styles; lists, tables, links, code blocks and images carry over.
+
+### Markdown to PDF
+- How: Open the Markdown and choose Save / Export ▸ PDF.
+- What carries over: The rendered preview, including tables and maths, is laid out on A4 pages.
+
+### Markdown to HTML
+- How: Open the Markdown and choose Save / Export ▸ Web page (.html).
+- What carries over: You get a clean standalone page with GitHub-style tables, task lists and maths.
+
+### HTML to Markdown
+- How: Open the HTML and choose Save / Export ▸ Markdown (.md).
+- What carries over: Headings, links, lists, emphasis, tables and code become Markdown; scripts and styles are removed.
+
+### HTML to Word (DOCX)
+- How: Open the HTML, click "Open as a Word-style document", then choose Save / Export ▸ Word document (.docx).
+- What carries over: Text, headings, lists, tables, links and images carry over; scripts are removed.
+
+### JSON to YAML
+- How: Open the JSON and choose Convert to… ▸ YAML in the toolbar.
+- What carries over: Nested objects and arrays keep their structure.
+
+### YAML to JSON
+- How: Open the YAML and choose Convert to… ▸ JSON in the toolbar.
+- What carries over: Anchors and aliases are resolved; multi-document YAML becomes an array.
+
+### XML to JSON
+- How: Open the XML and choose Convert to… ▸ JSON in the toolbar.
+- What carries over: Attributes become "@name" keys and repeated elements become arrays.
+
+### JSON to CSV
+- How: Open the JSON and choose Convert to… ▸ CSV in the toolbar.
+- What carries over: An array of objects becomes rows, with one column per key; nested values are kept as JSON text.
+
+### JSON to XML
+- How: Open the JSON and choose Convert to… ▸ XML in the toolbar.
+- What carries over: Keys become elements and arrays become repeated elements.
+
+### EPUB to Word (DOCX)
+- How: Open the EPUB and choose Save / Export ▸ Word document (.docx).
+- What carries over: All chapters are joined into one document, with a page break between chapters.
+
+### EPUB to Text
+- How: Open the EPUB and choose Save / Export ▸ Plain text (.txt).
+- What carries over: All chapters are exported as plain text in reading order.
+
+### MOBI to EPUB
+- How: Open the MOBI and choose Save / Export ▸ EPUB eBook (.epub).
+- What carries over: Chapters and pictures carry over. DRM-protected books cannot be opened.
+
+### AZW3 to EPUB
+- How: Open the AZW3 and choose Save / Export ▸ EPUB eBook (.epub).
+- What carries over: Chapters and pictures carry over. DRM-protected books cannot be opened.
+
+### FB2 to EPUB
+- How: Open the FB2 and choose Save / Export ▸ EPUB eBook (.epub).
+- What carries over: Sections become chapters, with the cover, pictures, poems and footnotes.
+
+### EML to PDF
+- How: Open the .eml and choose Save / Export ▸ PDF.
+- What carries over: You get the sender, recipients, date, subject and the formatted message body.
+
+### Outlook MSG to EML
+- How: Open the Outlook .msg and choose Save / Export ▸ Email message (.eml).
+- What carries over: Sender, recipients, subject, HTML or text body and attachments carry over, so any mail app can open it.
+
+### Outlook MSG to PDF
+- How: Open the Outlook .msg and choose Save / Export ▸ PDF.
+- What carries over: You get the message header and body as a printable page.
+
+### XPS to PDF
+- How: Open the XPS or OXPS file and choose Save / Export ▸ PDF.
+- What carries over: Each page is rendered at high resolution into the PDF.
+
+### LaTeX to PDF
+- How: Open the .tex file and choose Save / Export ▸ Preview as PDF.
+- What carries over: Sections, lists, tables and equations are typeset with KaTeX. Custom packages and macros are approximated, so use a full TeX system for publication.
+
+### SVG to PNG
+- How: Open the SVG and click Export PNG in the toolbar.
+- What carries over: The drawing is rendered at up to 1600 pixels wide on a transparent background.
+
+### PNG to PDF
+- How: Open the PNG and choose Save / Export ▸ PDF.
+- What carries over: The image becomes one PDF page at its own size; rotation and flips you made are applied.
+
+### JPG to PDF
+- How: Open the JPG and choose Save / Export ▸ PDF.
+- What carries over: The photo becomes one PDF page at its own size; rotation and flips you made are applied.
+
+### WEBP to PNG
+- How: Open the WebP image and choose Save / Export ▸ PNG image.
+- What carries over: Transparency is kept; rotation and flips you made are applied.

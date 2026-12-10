@@ -1,0 +1,205 @@
+# AnyDocument
+
+> Free, open-source online document viewer, editor and converter that runs entirely in the web browser. It opens 130+ file formats and never uploads the user's files. Made by Md Sarafat Alam Mozumder.
+
+- App: https://sarafatalamirfan.github.io/AnyDocument/
+- Source code: https://github.com/SarafatAlamIrfan/AnyDocument
+
+## Key facts
+- Opens 130+ file formats in the browser: Word (DOCX, DOC, ODT, RTF, WPD, HWP), PDF, Excel (XLSX, XLS, ODS, CSV, Numbers), PowerPoint (PPTX, PPT, ODP), eBooks (EPUB, MOBI, AZW3, FB2), Markdown, LaTeX, HTML, XML, JSON, YAML, email (EML, MSG), XPS and more.
+- Edits documents with a word-processor ribbon, spreadsheets with ~150 formulas and charts, and presentations with a slide editor and slideshow.
+- PDF tools: annotate, highlight, sign, fill forms, merge, split, extract, rotate and reorder pages.
+- Converts between formats: DOCX/ODT/RTF/PDF/HTML/Markdown/EPUB, XLSX/XLS/ODS/CSV/JSON, PPTX/PDF, JSON/YAML/XML/CSV, MSG/EML and more.
+- Private: files are processed locally in the browser and never uploaded. Free, no account, no watermark, open source.
+- Honest limits: proprietary layouts (InDesign, Publisher, QuarkXPress, PageMaker, OneNote), DjVu and CHM content can only be recovered as text, pictures and details; DRM-protected eBooks do not open; macros are never run.
+
+## How to use
+1. Open https://sarafatalamirfan.github.io/AnyDocument/
+2. Click Open (Ctrl+O) or drag a file onto the page.
+3. View or edit it.
+4. Use Save / Export to download it in another format.
+
+## Hubs
+- [All file formats](https://sarafatalamirfan.github.io/AnyDocument/file-formats.html): what each format is and how to open it
+- [All converters](https://sarafatalamirfan.github.io/AnyDocument/converters.html): free private conversions
+
+## File format pages
+- [Microsoft Word Open XML Document (.docx)](https://sarafatalamirfan.github.io/AnyDocument/open-docx-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Microsoft Word 97–2003 Binary Document (.doc)](https://sarafatalamirfan.github.io/AnyDocument/open-doc-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Microsoft Word Macro-Enabled Document (.docm)](https://sarafatalamirfan.github.io/AnyDocument/open-docm-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Microsoft Word Template (.dotx)](https://sarafatalamirfan.github.io/AnyDocument/open-dotx-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Microsoft Word 97–2003 Template (.dot)](https://sarafatalamirfan.github.io/AnyDocument/open-dot-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Microsoft Word Macro-Enabled Template (.dotm)](https://sarafatalamirfan.github.io/AnyDocument/open-dotm-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [OpenDocument Text (.odt)](https://sarafatalamirfan.github.io/AnyDocument/open-odt-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [OpenDocument Text Template (.ott)](https://sarafatalamirfan.github.io/AnyDocument/open-ott-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Flat OpenDocument Text (.fodt)](https://sarafatalamirfan.github.io/AnyDocument/open-fodt-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [StarOffice / OpenOffice.org 1.x Writer (.sxw)](https://sarafatalamirfan.github.io/AnyDocument/open-sxw-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Rich Text Format (.rtf)](https://sarafatalamirfan.github.io/AnyDocument/open-rtf-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [WordPerfect Document (.wpd)](https://sarafatalamirfan.github.io/AnyDocument/open-wpd-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Microsoft Works / WPS Office Document (.wps)](https://sarafatalamirfan.github.io/AnyDocument/open-wps-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Hangul Word Processor Document (.hwp)](https://sarafatalamirfan.github.io/AnyDocument/open-hwp-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Hangul OWPML Document (.hwpx)](https://sarafatalamirfan.github.io/AnyDocument/open-hwpx-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Windows Write Document (.wri)](https://sarafatalamirfan.github.io/AnyDocument/open-wri-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [AbiWord Document (.abw)](https://sarafatalamirfan.github.io/AnyDocument/open-abw-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Apple Pages Document (.pages)](https://sarafatalamirfan.github.io/AnyDocument/open-pages-file-online.html): Recover text, pictures and details; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Lotus Word Pro Document (.lwp)](https://sarafatalamirfan.github.io/AnyDocument/open-lwp-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [Portable Document Format (.pdf)](https://sarafatalamirfan.github.io/AnyDocument/open-pdf-file-online.html): Open and edit; saves as PDF (with your edits), DOCX (text), TXT, PNG page images
+- [XML Paper Specification (.xps)](https://sarafatalamirfan.github.io/AnyDocument/open-xps-file-online.html): Open, read and export; saves as PDF, SVG pages, TXT
+- [OpenXPS Document (.oxps)](https://sarafatalamirfan.github.io/AnyDocument/open-oxps-file-online.html): Open, read and export; saves as PDF, SVG pages, TXT
+- [PostScript (.ps)](https://sarafatalamirfan.github.io/AnyDocument/open-ps-file-online.html): Open and edit; saves as PS source, TXT, HTML
+- [Encapsulated PostScript (.eps)](https://sarafatalamirfan.github.io/AnyDocument/open-eps-file-online.html): Open and edit; saves as EPS source, TXT, HTML
+- [Encapsulated PostScript Interchange (.epsi)](https://sarafatalamirfan.github.io/AnyDocument/open-epsi-file-online.html): Open and edit; saves as EPSI source, TXT, HTML
+- [Adobe Illustrator Artwork (.ai)](https://sarafatalamirfan.github.io/AnyDocument/open-ai-file-online.html): Open and edit; saves as PDF, TXT
+- [DjVu Document (.djvu)](https://sarafatalamirfan.github.io/AnyDocument/open-djvu-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [Plain Text (.txt)](https://sarafatalamirfan.github.io/AnyDocument/open-txt-file-online.html): Open and edit; saves as TXT, TXT, HTML
+- [Markdown (.md)](https://sarafatalamirfan.github.io/AnyDocument/open-md-file-online.html): Open and edit; saves as Markdown, HTML, DOCX, PDF, ODT, EPUB, TXT
+- [LaTeX Source Document (.tex)](https://sarafatalamirfan.github.io/AnyDocument/open-tex-file-online.html): Open and edit; saves as TeX, PDF, DOCX, HTML, TXT
+- [BibTeX Bibliography (.bib)](https://sarafatalamirfan.github.io/AnyDocument/open-bib-file-online.html): Open and edit; saves as BIB, TXT, HTML
+- [Log File (.log)](https://sarafatalamirfan.github.io/AnyDocument/open-log-file-online.html): Open and edit; saves as LOG, TXT, HTML
+- [ASCII Text File (.asc)](https://sarafatalamirfan.github.io/AnyDocument/open-asc-file-online.html): Open and edit; saves as ASC, TXT, HTML
+- [NFO Information File (.nfo)](https://sarafatalamirfan.github.io/AnyDocument/open-nfo-file-online.html): Open and edit; saves as NFO, TXT, HTML
+- [reStructuredText (.rst)](https://sarafatalamirfan.github.io/AnyDocument/open-rst-file-online.html): Open and edit; saves as RST, TXT, HTML
+- [AsciiDoc Document (.adoc)](https://sarafatalamirfan.github.io/AnyDocument/open-adoc-file-online.html): Open and edit; saves as ADOC, TXT, HTML
+- [Org-mode File (.org)](https://sarafatalamirfan.github.io/AnyDocument/open-org-file-online.html): Open and edit; saves as ORG, TXT, HTML
+- [Textile Markup (.textile)](https://sarafatalamirfan.github.io/AnyDocument/open-textile-file-online.html): Open and edit; saves as TEXTILE, TXT, HTML
+- [SubRip Subtitle (.srt)](https://sarafatalamirfan.github.io/AnyDocument/open-srt-file-online.html): Open and edit; saves as SRT, TXT, HTML
+- [WebVTT Subtitle (.vtt)](https://sarafatalamirfan.github.io/AnyDocument/open-vtt-file-online.html): Open and edit; saves as VTT, TXT, HTML
+- [INI Configuration File (.ini)](https://sarafatalamirfan.github.io/AnyDocument/open-ini-file-online.html): Open and edit; saves as INI, TXT, HTML
+- [TOML Configuration File (.toml)](https://sarafatalamirfan.github.io/AnyDocument/open-toml-file-online.html): Open and edit; saves as TOML, TXT, HTML
+- [Configuration File (.cfg)](https://sarafatalamirfan.github.io/AnyDocument/open-cfg-file-online.html): Open and edit; saves as CFG, TXT, HTML
+- [Microsoft Excel Open XML Workbook (.xlsx)](https://sarafatalamirfan.github.io/AnyDocument/open-xlsx-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft Excel 97–2003 Workbook (.xls)](https://sarafatalamirfan.github.io/AnyDocument/open-xls-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft Excel Macro-Enabled Workbook (.xlsm)](https://sarafatalamirfan.github.io/AnyDocument/open-xlsm-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft Excel Binary Workbook (.xlsb)](https://sarafatalamirfan.github.io/AnyDocument/open-xlsb-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft Excel Template (.xltx)](https://sarafatalamirfan.github.io/AnyDocument/open-xltx-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft Excel 97–2003 Template (.xlt)](https://sarafatalamirfan.github.io/AnyDocument/open-xlt-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft Excel Macro-Enabled Template (.xltm)](https://sarafatalamirfan.github.io/AnyDocument/open-xltm-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [OpenDocument Spreadsheet (.ods)](https://sarafatalamirfan.github.io/AnyDocument/open-ods-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [OpenDocument Spreadsheet Template (.ots)](https://sarafatalamirfan.github.io/AnyDocument/open-ots-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Flat OpenDocument Spreadsheet (.fods)](https://sarafatalamirfan.github.io/AnyDocument/open-fods-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Apple Numbers Spreadsheet (.numbers)](https://sarafatalamirfan.github.io/AnyDocument/open-numbers-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, CSV, TSV, JSON, HTML, PDF
+- [Comma-Separated Values (.csv)](https://sarafatalamirfan.github.io/AnyDocument/open-csv-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Tab-Separated Values (.tsv)](https://sarafatalamirfan.github.io/AnyDocument/open-tsv-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Data Interchange Format (.dif)](https://sarafatalamirfan.github.io/AnyDocument/open-dif-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [SYLK Symbolic Link (.slk)](https://sarafatalamirfan.github.io/AnyDocument/open-slk-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [StarOffice / OpenOffice.org 1.x Calc (.sxc)](https://sarafatalamirfan.github.io/AnyDocument/open-sxc-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [WPS Spreadsheets Workbook (.et)](https://sarafatalamirfan.github.io/AnyDocument/open-et-file-online.html): Open and edit; saves as XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
+- [Microsoft PowerPoint Open XML Presentation (.pptx)](https://sarafatalamirfan.github.io/AnyDocument/open-pptx-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint 97–2003 Presentation (.ppt)](https://sarafatalamirfan.github.io/AnyDocument/open-ppt-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint Macro-Enabled Presentation (.pptm)](https://sarafatalamirfan.github.io/AnyDocument/open-pptm-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint Slide Show (.ppsx)](https://sarafatalamirfan.github.io/AnyDocument/open-ppsx-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint 97–2003 Slide Show (.pps)](https://sarafatalamirfan.github.io/AnyDocument/open-pps-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint Macro-Enabled Slide Show (.ppsm)](https://sarafatalamirfan.github.io/AnyDocument/open-ppsm-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint Template (.potx)](https://sarafatalamirfan.github.io/AnyDocument/open-potx-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint 97–2003 Template (.pot)](https://sarafatalamirfan.github.io/AnyDocument/open-pot-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Microsoft PowerPoint Macro-Enabled Template (.potm)](https://sarafatalamirfan.github.io/AnyDocument/open-potm-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [OpenDocument Presentation (.odp)](https://sarafatalamirfan.github.io/AnyDocument/open-odp-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [OpenDocument Presentation Template (.otp)](https://sarafatalamirfan.github.io/AnyDocument/open-otp-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Flat OpenDocument Presentation (.fodp)](https://sarafatalamirfan.github.io/AnyDocument/open-fodp-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [StarOffice / OpenOffice.org 1.x Impress (.sxi)](https://sarafatalamirfan.github.io/AnyDocument/open-sxi-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [Apple Keynote Presentation (.key)](https://sarafatalamirfan.github.io/AnyDocument/open-key-file-online.html): Recover text, pictures and details; saves as PPTX, PDF, HTML slideshow, TXT
+- [Scribus Document (.sla)](https://sarafatalamirfan.github.io/AnyDocument/open-sla-file-online.html): Open and edit; saves as PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
+- [InDesign Markup Language (.idml)](https://sarafatalamirfan.github.io/AnyDocument/open-idml-file-online.html): Open and edit; saves as DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
+- [Adobe InDesign Document (.indd)](https://sarafatalamirfan.github.io/AnyDocument/open-indd-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [Adobe InDesign Template (.indt)](https://sarafatalamirfan.github.io/AnyDocument/open-indt-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [Microsoft Publisher Document (.pub)](https://sarafatalamirfan.github.io/AnyDocument/open-pub-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [QuarkXPress Document (.qxd)](https://sarafatalamirfan.github.io/AnyDocument/open-qxd-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [QuarkXPress Project (.qxp)](https://sarafatalamirfan.github.io/AnyDocument/open-qxp-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [Adobe PageMaker Document (.pmd)](https://sarafatalamirfan.github.io/AnyDocument/open-pmd-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [EPUB Electronic Publication (.epub)](https://sarafatalamirfan.github.io/AnyDocument/open-epub-file-online.html): Open and edit; saves as EPUB, DOCX, HTML, TXT
+- [Mobipocket eBook (.mobi)](https://sarafatalamirfan.github.io/AnyDocument/open-mobi-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Amazon Kindle eBook (.azw)](https://sarafatalamirfan.github.io/AnyDocument/open-azw-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Amazon Kindle Format 8 (KF8) (.azw3)](https://sarafatalamirfan.github.io/AnyDocument/open-azw3-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Mobipocket / Palm Resource eBook (.prc)](https://sarafatalamirfan.github.io/AnyDocument/open-prc-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Palm Database eBook (PalmDOC) (.pdb)](https://sarafatalamirfan.github.io/AnyDocument/open-pdb-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [FictionBook 2 (.fb2)](https://sarafatalamirfan.github.io/AnyDocument/open-fb2-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Zipped FictionBook (.fbz)](https://sarafatalamirfan.github.io/AnyDocument/open-fbz-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Comic Book ZIP Archive (.cbz)](https://sarafatalamirfan.github.io/AnyDocument/open-cbz-file-online.html): Open, read and export; saves as EPUB, DOCX, HTML, TXT
+- [Microsoft Compiled HTML Help (.chm)](https://sarafatalamirfan.github.io/AnyDocument/open-chm-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [HyperText Markup Language (.html)](https://sarafatalamirfan.github.io/AnyDocument/open-html-file-online.html): Open and edit; saves as HTML, Markdown, DOCX (document mode), TXT
+- [Extensible HTML (.xhtml)](https://sarafatalamirfan.github.io/AnyDocument/open-xhtml-file-online.html): Open and edit; saves as HTML, Markdown, DOCX (document mode), TXT
+- [MHTML Web Archive (.mht)](https://sarafatalamirfan.github.io/AnyDocument/open-mht-file-online.html): Open and edit; saves as HTML, Markdown, DOCX (document mode), TXT
+- [Extensible Markup Language (.xml)](https://sarafatalamirfan.github.io/AnyDocument/open-xml-file-online.html): Open and edit; saves as XML, JSON, YAML, CSV, TXT
+- [Scalable Vector Graphics (.svg)](https://sarafatalamirfan.github.io/AnyDocument/open-svg-file-online.html): Open and edit; saves as SVG, PNG, TXT
+- [JavaScript Object Notation (.json)](https://sarafatalamirfan.github.io/AnyDocument/open-json-file-online.html): Open and edit; saves as JSON, YAML, XML, CSV, XLSX (via spreadsheet), TXT
+- [JSON Lines (.jsonl)](https://sarafatalamirfan.github.io/AnyDocument/open-jsonl-file-online.html): Open and edit; saves as JSONL, TXT, HTML
+- [GeoJSON (.geojson)](https://sarafatalamirfan.github.io/AnyDocument/open-geojson-file-online.html): Open and edit; saves as JSON, YAML, XML, CSV, XLSX (via spreadsheet), TXT
+- [Jupyter Notebook (.ipynb)](https://sarafatalamirfan.github.io/AnyDocument/open-ipynb-file-online.html): Open and edit; saves as JSON, YAML, XML, CSV, XLSX (via spreadsheet), TXT
+- [YAML (.yaml)](https://sarafatalamirfan.github.io/AnyDocument/open-yaml-file-online.html): Open and edit; saves as YAML, JSON, XML, CSV, TXT
+- [Email Message (MIME) (.eml)](https://sarafatalamirfan.github.io/AnyDocument/open-eml-file-online.html): Open and edit; saves as EML, PDF, HTML, TXT, ZIP of attachments
+- [Microsoft Outlook Message (.msg)](https://sarafatalamirfan.github.io/AnyDocument/open-msg-file-online.html): Open, read and export; saves as EML, PDF, HTML, TXT, ZIP of attachments
+- [vCard Contact File (.vcf)](https://sarafatalamirfan.github.io/AnyDocument/open-vcf-file-online.html): Open and edit; saves as VCF, TXT, HTML
+- [iCalendar File (.ics)](https://sarafatalamirfan.github.io/AnyDocument/open-ics-file-online.html): Open and edit; saves as ICS, TXT, HTML
+- [Microsoft OneNote Section (.one)](https://sarafatalamirfan.github.io/AnyDocument/open-one-file-online.html): Recover text, pictures and details; saves as TXT, DOCX (recovered text), ZIP of embedded pictures
+- [RSS Feed (.rss)](https://sarafatalamirfan.github.io/AnyDocument/open-rss-file-online.html): Open and edit; saves as XML, JSON, YAML, CSV, TXT
+- [OPML Outline (.opml)](https://sarafatalamirfan.github.io/AnyDocument/open-opml-file-online.html): Open and edit; saves as XML, JSON, YAML, CSV, TXT
+- [Apple Property List (.plist)](https://sarafatalamirfan.github.io/AnyDocument/open-plist-file-online.html): Open and edit; saves as XML, JSON, YAML, CSV, TXT
+- [JavaScript Source (.js)](https://sarafatalamirfan.github.io/AnyDocument/open-js-file-online.html): Open and edit; saves as JS, TXT, HTML
+- [TypeScript Source (.ts)](https://sarafatalamirfan.github.io/AnyDocument/open-ts-file-online.html): Open and edit; saves as TS, TXT, HTML
+- [Python Script (.py)](https://sarafatalamirfan.github.io/AnyDocument/open-py-file-online.html): Open and edit; saves as PY, TXT, HTML
+- [Cascading Style Sheets (.css)](https://sarafatalamirfan.github.io/AnyDocument/open-css-file-online.html): Open and edit; saves as CSS, TXT, HTML
+- [SQL Script (.sql)](https://sarafatalamirfan.github.io/AnyDocument/open-sql-file-online.html): Open and edit; saves as SQL, TXT, HTML
+- [Shell Script (.sh)](https://sarafatalamirfan.github.io/AnyDocument/open-sh-file-online.html): Open and edit; saves as SH, TXT, HTML
+- [C / C++ Source (.c)](https://sarafatalamirfan.github.io/AnyDocument/open-c-file-online.html): Open and edit; saves as C, TXT, HTML
+- [Java Source (.java)](https://sarafatalamirfan.github.io/AnyDocument/open-java-file-online.html): Open and edit; saves as JAVA, TXT, HTML
+- [Go Source (.go)](https://sarafatalamirfan.github.io/AnyDocument/open-go-file-online.html): Open and edit; saves as GO, TXT, HTML
+- [Rust Source (.rs)](https://sarafatalamirfan.github.io/AnyDocument/open-rs-file-online.html): Open and edit; saves as RS, TXT, HTML
+- [PHP Script (.php)](https://sarafatalamirfan.github.io/AnyDocument/open-php-file-online.html): Open and edit; saves as PHP, TXT, HTML
+- [Ruby Script (.rb)](https://sarafatalamirfan.github.io/AnyDocument/open-rb-file-online.html): Open and edit; saves as RB, TXT, HTML
+- [Portable Network Graphics (.png)](https://sarafatalamirfan.github.io/AnyDocument/open-png-file-online.html): Open and edit; saves as PNG, JPG, WebP, PDF
+- [JPEG Image (.jpg)](https://sarafatalamirfan.github.io/AnyDocument/open-jpg-file-online.html): Open and edit; saves as PNG, JPG, WebP, PDF
+- [Graphics Interchange Format (.gif)](https://sarafatalamirfan.github.io/AnyDocument/open-gif-file-online.html): Open, read and export; saves as PNG, JPG, WebP, PDF
+- [WebP Image (.webp)](https://sarafatalamirfan.github.io/AnyDocument/open-webp-file-online.html): Open and edit; saves as PNG, JPG, WebP, PDF
+- [Bitmap Image (.bmp)](https://sarafatalamirfan.github.io/AnyDocument/open-bmp-file-online.html): Open and edit; saves as PNG, JPG, WebP, PDF
+
+## Converter pages
+- [Word (DOCX) to PDF](https://sarafatalamirfan.github.io/AnyDocument/docx-to-pdf-converter.html): Text, headings, lists, tables, images and colours carry over. Very complex Word layouts (text boxes, columns) may shift.
+- [Word (DOCX) to ODT](https://sarafatalamirfan.github.io/AnyDocument/docx-to-odt-converter.html): Headings, paragraph styles, bold, italic, colours, lists, tables, links and images carry over.
+- [Word (DOCX) to Markdown](https://sarafatalamirfan.github.io/AnyDocument/docx-to-markdown-converter.html): Headings, emphasis, lists, links, tables and code become Markdown. Colours and fonts are dropped because Markdown has no way to store them.
+- [Word (DOCX) to RTF](https://sarafatalamirfan.github.io/AnyDocument/docx-to-rtf-converter.html): Fonts, sizes, colours, alignment, lists, tables and PNG images carry over.
+- [Word (DOCX) to EPUB](https://sarafatalamirfan.github.io/AnyDocument/docx-to-epub-converter.html): Text, headings, lists, tables and images go into reflowable chapters with a table of contents.
+- [Word (DOCX) to HTML](https://sarafatalamirfan.github.io/AnyDocument/docx-to-html-converter.html): You get one self-contained page with the formatting and images.
+- [Word DOC to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/doc-to-docx-converter.html): Text, paragraphs, tables and pictures are recovered; original fonts and exact layout are simplified.
+- [ODT to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/odt-to-docx-converter.html): Headings, styles, lists, tables, links, footnote markers and images carry over.
+- [RTF to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/rtf-to-docx-converter.html): Fonts, colours, alignment, tables, links and embedded PNG/JPEG pictures carry over.
+- [WPD to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/wpd-to-docx-converter.html): The text is recovered; WordPerfect formatting codes are removed.
+- [HWP to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/hwp-to-docx-converter.html): Korean text and pictures are recovered; complex layout objects are simplified.
+- [Pages to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/pages-to-docx-converter.html): Only text is recovered from Apple's private format, not styles or layout.
+- [PDF to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/pdf-to-docx-converter.html): Each page's text becomes editable paragraphs with page breaks. Layout, fonts and images are not rebuilt, and scanned PDFs without a text layer give no text (there is no OCR).
+- [PDF to PNG](https://sarafatalamirfan.github.io/AnyDocument/pdf-to-png-converter.html): Every page is rendered at twice its normal size and packed into one ZIP file.
+- [PDF to Text](https://sarafatalamirfan.github.io/AnyDocument/pdf-to-txt-converter.html): All selectable text is extracted page by page. Scanned pages without a text layer give no text.
+- [XLSX to CSV](https://sarafatalamirfan.github.io/AnyDocument/xlsx-to-csv-converter.html): Values are exported as displayed, with UTF-8 encoding so accents and non-Latin scripts survive in Excel.
+- [CSV to Excel (XLSX)](https://sarafatalamirfan.github.io/AnyDocument/csv-to-xlsx-converter.html): The delimiter is detected automatically; numbers become real numbers while codes with leading zeros stay as text.
+- [XLS to Excel (XLSX)](https://sarafatalamirfan.github.io/AnyDocument/xls-to-xlsx-converter.html): Values, formulas, number formats, merged cells and column widths carry over.
+- [ODS to Excel (XLSX)](https://sarafatalamirfan.github.io/AnyDocument/ods-to-xlsx-converter.html): Every sheet with its values, formulas, number formats and merges carries over.
+- [XLSX to ODS](https://sarafatalamirfan.github.io/AnyDocument/xlsx-to-ods-converter.html): Every sheet with its values, formulas, number formats and merges carries over.
+- [XLSX to JSON](https://sarafatalamirfan.github.io/AnyDocument/xlsx-to-json-converter.html): Each row becomes one JSON object, ready for scripts and APIs.
+- [Numbers to Excel (XLSX)](https://sarafatalamirfan.github.io/AnyDocument/numbers-to-xlsx-converter.html): Tables become sheets with their values; charts and Numbers styling are not carried over.
+- [PPTX to PDF](https://sarafatalamirfan.github.io/AnyDocument/pptx-to-pdf-converter.html): Text, shapes, pictures, tables, charts and backgrounds are rendered as they look in AnyDocument.
+- [PPT to PowerPoint (PPTX)](https://sarafatalamirfan.github.io/AnyDocument/ppt-to-pptx-converter.html): Slide text and pictures are recovered and rebuilt with simple title and body boxes.
+- [ODP to PowerPoint (PPTX)](https://sarafatalamirfan.github.io/AnyDocument/odp-to-pptx-converter.html): Text frames, shapes, pictures, tables and speaker notes carry over.
+- [Keynote to PowerPoint (PPTX)](https://sarafatalamirfan.github.io/AnyDocument/key-to-pptx-converter.html): You get the stored slide preview, the presentation's pictures and recovered text, not editable Keynote slides.
+- [Markdown to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/markdown-to-docx-converter.html): Headings become real Word heading styles; lists, tables, links, code blocks and images carry over.
+- [Markdown to PDF](https://sarafatalamirfan.github.io/AnyDocument/markdown-to-pdf-converter.html): The rendered preview, including tables and maths, is laid out on A4 pages.
+- [Markdown to HTML](https://sarafatalamirfan.github.io/AnyDocument/markdown-to-html-converter.html): You get a clean standalone page with GitHub-style tables, task lists and maths.
+- [HTML to Markdown](https://sarafatalamirfan.github.io/AnyDocument/html-to-markdown-converter.html): Headings, links, lists, emphasis, tables and code become Markdown; scripts and styles are removed.
+- [HTML to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/html-to-docx-converter.html): Text, headings, lists, tables, links and images carry over; scripts are removed.
+- [JSON to YAML](https://sarafatalamirfan.github.io/AnyDocument/json-to-yaml-converter.html): Nested objects and arrays keep their structure.
+- [YAML to JSON](https://sarafatalamirfan.github.io/AnyDocument/yaml-to-json-converter.html): Anchors and aliases are resolved; multi-document YAML becomes an array.
+- [XML to JSON](https://sarafatalamirfan.github.io/AnyDocument/xml-to-json-converter.html): Attributes become "@name" keys and repeated elements become arrays.
+- [JSON to CSV](https://sarafatalamirfan.github.io/AnyDocument/json-to-csv-converter.html): An array of objects becomes rows, with one column per key; nested values are kept as JSON text.
+- [JSON to XML](https://sarafatalamirfan.github.io/AnyDocument/json-to-xml-converter.html): Keys become elements and arrays become repeated elements.
+- [EPUB to Word (DOCX)](https://sarafatalamirfan.github.io/AnyDocument/epub-to-docx-converter.html): All chapters are joined into one document, with a page break between chapters.
+- [EPUB to Text](https://sarafatalamirfan.github.io/AnyDocument/epub-to-txt-converter.html): All chapters are exported as plain text in reading order.
+- [MOBI to EPUB](https://sarafatalamirfan.github.io/AnyDocument/mobi-to-epub-converter.html): Chapters and pictures carry over. DRM-protected books cannot be opened.
+- [AZW3 to EPUB](https://sarafatalamirfan.github.io/AnyDocument/azw3-to-epub-converter.html): Chapters and pictures carry over. DRM-protected books cannot be opened.
+- [FB2 to EPUB](https://sarafatalamirfan.github.io/AnyDocument/fb2-to-epub-converter.html): Sections become chapters, with the cover, pictures, poems and footnotes.
+- [EML to PDF](https://sarafatalamirfan.github.io/AnyDocument/eml-to-pdf-converter.html): You get the sender, recipients, date, subject and the formatted message body.
+- [Outlook MSG to EML](https://sarafatalamirfan.github.io/AnyDocument/msg-to-eml-converter.html): Sender, recipients, subject, HTML or text body and attachments carry over, so any mail app can open it.
+- [Outlook MSG to PDF](https://sarafatalamirfan.github.io/AnyDocument/msg-to-pdf-converter.html): You get the message header and body as a printable page.
+- [XPS to PDF](https://sarafatalamirfan.github.io/AnyDocument/xps-to-pdf-converter.html): Each page is rendered at high resolution into the PDF.
+- [LaTeX to PDF](https://sarafatalamirfan.github.io/AnyDocument/latex-to-pdf-converter.html): Sections, lists, tables and equations are typeset with KaTeX. Custom packages and macros are approximated, so use a full TeX system for publication.
+- [SVG to PNG](https://sarafatalamirfan.github.io/AnyDocument/svg-to-png-converter.html): The drawing is rendered at up to 1600 pixels wide on a transparent background.
+- [PNG to PDF](https://sarafatalamirfan.github.io/AnyDocument/png-to-pdf-converter.html): The image becomes one PDF page at its own size; rotation and flips you made are applied.
+- [JPG to PDF](https://sarafatalamirfan.github.io/AnyDocument/jpg-to-pdf-converter.html): The photo becomes one PDF page at its own size; rotation and flips you made are applied.
+- [WEBP to PNG](https://sarafatalamirfan.github.io/AnyDocument/webp-to-png-converter.html): Transparency is kept; rotation and flips you made are applied.

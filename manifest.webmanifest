@@ -1,0 +1,117 @@
+{
+ "name": "AnyDocument \u2013 Open, edit and convert any document",
+ "short_name": "AnyDocument",
+ "description": "Free in-browser viewer, editor and converter for 130+ document formats.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#d5dbe0",
+ "theme_color": "#e8251a",
+ "lang": "en",
+ "categories": [
+  "productivity",
+  "utilities",
+  "business"
+ ],
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "assets/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "docs/screenshot.png",
+   "sizes": "2160x1290",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "AnyDocument home screen"
+  }
+ ],
+ "file_handlers": [
+  {
+   "action": "./",
+   "accept": {
+    "application/octet-stream": [
+     ".docx",
+     ".doc",
+     ".docm",
+     ".dotx",
+     ".dot",
+     ".dotm",
+     ".odt",
+     ".ott",
+     ".fodt",
+     ".sxw",
+     ".rtf",
+     ".wpd",
+     ".wps",
+     ".hwp",
+     ".hwpx",
+     ".wri",
+     ".abw",
+     ".pages",
+     ".lwp",
+     ".pdf",
+     ".xps",
+     ".oxps",
+     ".ps",
+     ".eps",
+     ".epsi",
+     ".ai",
+     ".djvu",
+     ".txt",
+     ".md",
+     ".tex",
+     ".bib",
+     ".log",
+     ".asc",
+     ".nfo",
+     ".rst",
+     ".adoc",
+     ".org",
+     ".textile",
+     ".srt",
+     ".vtt",
+     ".ini",
+     ".toml",
+     ".cfg",
+     ".xlsx",
+     ".xls",
+     ".xlsm",
+     ".xlsb",
+     ".xltx",
+     ".xlt",
+     ".xltm",
+     ".ods",
+     ".ots",
+     ".fods",
+     ".numbers",
+     ".csv",
+     ".tsv",
+     ".dif",
+     ".slk",
+     ".sxc",
+     ".et"
+    ]
+   }
+  }
+ ]
+}
