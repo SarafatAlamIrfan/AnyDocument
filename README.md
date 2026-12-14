@@ -47,6 +47,12 @@ An internet connection is needed the first time each kind of file is opened, to 
 - `file-formats.html`, `converters.html` – hub pages linking to all of the above.
 - `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `manifest.webmanifest`, `404.html`, `assets/` – search, AI-assistant and install metadata, icons and the social preview image.
 
+## Security and quality
+
+- Everything runs in the browser; files are never uploaded. Document HTML is sanitized (DOMPurify 3.5) and document styles are scoped so a file can't run script or restyle the app.
+- `vercel.json` sets a Content-Security-Policy and other security headers, and cache rules.
+- The latest release QA (format coverage, security, accessibility, SEO, performance) is in [`docs/QA-REPORT.md`](docs/QA-REPORT.md).
+
 ## SEO, GEO and AEO
 
 - Every page has a unique title, description, canonical URL, Open Graph and Twitter card, and JSON-LD (WebApplication, WebPage, BreadcrumbList, HowTo, FAQPage, ItemList, Person).
