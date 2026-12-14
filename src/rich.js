@@ -22,7 +22,7 @@ const rstyle=document.createElement('style');rstyle.textContent=`
 .findp{padding:10px 12px;display:grid;gap:6px}.findp input[type=text]{height:34px;border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:0 8px;width:100%}
 .findp .row{display:flex;gap:4px;flex-wrap:wrap}.findp label{font-size:12px;display:flex;gap:4px;align-items:center;color:var(--mute)}
 .chars{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:4px}.chars button{height:40px;border:1px solid var(--line);background:var(--panel);border-radius:6px;cursor:pointer;font-size:18px}
-.tgrid{display:grid;grid-template-columns:repeat(10,22px);gap:2px}.tgrid span{width:22px;height:22px;border:1px solid var(--line);border-radius:2px}.tgrid span.on{background:var(--sel);border-color:var(--acc)}
+.tgrid{display:grid;grid-template-columns:repeat(10,22px);gap:2px}.tgrid span{width:22px;height:22px;border:1px solid var(--line);border-radius:2px}.tgrid span.on{background:var(--sel);border-color:var(--acc-t)}
 @media print{.sheet .pgbreak::after{display:none}}`;document.head.append(rstyle);
 
 function richEditor(tab,html,opt={}){
@@ -31,7 +31,7 @@ function richEditor(tab,html,opt={}){
  const ws=h('div',{class:'ws rws'});const side=h('aside',{class:'side auto'});const desk=h('div',{class:'desk'});const right=h('aside',{class:'side right',hidden:true});ws.append(side,desk,right);tab.body.append(ws);
  let ed;
  if(opt.docxNode){ed=opt.docxNode;ed.setAttribute('contenteditable','true');ed.classList.add('sheet-docx');desk.append(ed);ed.style.outline='none';}
- else{ed=h('div',{class:'paper sheet',contenteditable:'true',spellcheck:'true'});ed.innerHTML=html||'<p><br></p>';desk.append(ed);}
+ else{ed=h('div',{class:'paper sheet docscope',contenteditable:'true',spellcheck:'true'});ed.innerHTML=(html?sanitizeHTML(html):'')||'<p><br></p>';desk.append(ed);}
  tab.editor=ed;
  const applyPage=()=>{if(opt.docxNode){ed.style.zoom=st.zoom;return}const[w,hh]=PAGE_SIZES[st.size];const W=st.orient==='portrait'?w:hh,H=st.orient==='portrait'?hh:w;Object.assign(ed.style,{width:W+'px',minHeight:H+'px',padding:st.margin+'px',background:st.pageColor,zoom:st.zoom});};applyPage();
  // selection memory
@@ -113,7 +113,7 @@ function richEditor(tab,html,opt={}){
   {label:'Rich Text Format (.rtf)',ext:'rtf',fn:async()=>htmlToRtf(tab.editor,{page:st})},
   {label:'PDF document (.pdf)',ext:'pdf',fn:async()=>htmlToPdf(tab.editor,{page:st,title:nm()})},
   {label:'Web page (.html)',ext:'html',fn:async()=>new Blob([standaloneHTML(nm(),tab.editor.innerHTML)],{type:'text/html'})},
-  {label:'Markdown (.md)',ext:'md',fn:async()=>{await need('turndown');const td=new TurndownService({headingStyle:'atx',codeBlockStyle:'fenced',bulletListMarker:'-'});td.keep(['sub','sup','u']);return td.turndown(tab.editor.innerHTML)}},
+  {label:'Markdown (.md)',ext:'md',fn:async()=>{await need('turndown');const td=new TurndownService({headingStyle:'atx',codeBlockStyle:'fenced',bulletListMarker:'-'});td.keep(['sub','sup','u']);td.remove(['style','script','noscript','template']);return td.turndown(tab.editor.innerHTML)}},
   {label:'Plain text (.txt)',ext:'txt',fn:async()=>tab.editor.innerText},
   {label:'EPUB eBook (.epub)',ext:'epub',fn:async()=>htmlToEpub(nm(),tab.editor)},
   {label:'Word 97 compatible (.doc, HTML-based)',ext:'doc',fn:async()=>new Blob(['<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>'+esc(nm())+'</title></head><body>'+tab.editor.innerHTML+'</body></html>'],{type:'application/msword'})}
@@ -346,4 +346,5 @@ function openWri(tab,buf){const b=toU8(buf);const fcMac=u32(b,14);const t=dec(b.
 /* AbiWord */
 function openAbw(tab,buf){const d=parseXML(dec(toU8(buf)));const conv=n=>{let x='';for(const c of n.childNodes){if(c.nodeType===3){x+=esc(c.nodeValue);continue}if(c.nodeType!==1)continue;const props=(at(c,'props')||'').replace(/font-family/g,'font-family');switch(c.localName){case'p':{const st=at(c,'style')||'';const m=/Heading (\d)/.exec(st);x+=m?`<h${m[1]} style="${esc(props)}">${conv(c)}</h${m[1]}>`:`<p style="${esc(props)}">${conv(c)||'<br>'}</p>`;break}case'c':x+=`<span style="${esc(props)}">${conv(c)}</span>`;break;case'br':x+='<br>';break;case'a':x+=`<a href="${esc(at(c,'href')||'')}">${conv(c)}</a>`;break;case'table':x+=`<table>${conv(c)}</table>`;break;case'cell':x+=`<td>${conv(c)}</td>`;break;case'image':{const id=at(c,'dataid');const dd=[...xall(d,'d')].find(e=>at(e,'name')===id);if(dd)x+=`<img src="data:${at(dd,'mime-type')||'image/png'};base64,${dd.textContent.trim()}">`;break}case'data':case'styles':case'metadata':case'history':case'revisions':case'pagesize':case'ignorewords':break;default:x+=conv(c)}}return x};
  let html=conv(x1(d,'section')?d.documentElement:d.documentElement);html=html.replace(/<\/td>(?=<td>)/g,'</td>');richEditor(tab,html,{label:'AbiWord document',preferExt:'odt'});}
-function sanitizeHTML(t){const d=new DOMParser().parseFromString(t,'text/html');d.querySelectorAll('script,iframe,object,embed,link[rel=import],meta[http-equiv]').forEach(e=>e.remove());d.querySelectorAll('*').forEach(e=>{for(const a of [...e.attributes])if(/^on/i.test(a.name)||/^\s*javascript:/i.test(a.value))e.removeAttribute(a.name)});const st=[...d.querySelectorAll('style')].map(s=>s.outerHTML).join('');return st+d.body.innerHTML;}
+function sanitizeHTML(t,opt={}){const d=new DOMParser().parseFromString(t,'text/html');d.querySelectorAll('script,iframe,object,embed,link[rel=import],meta[http-equiv]').forEach(e=>e.remove());d.querySelectorAll('*').forEach(e=>{for(const a of [...e.attributes])if(/^on/i.test(a.name)||/^\s*javascript:/i.test(a.value))e.removeAttribute(a.name)});const st=[...d.querySelectorAll('style')].map(s=>opt.keepStyles?s.outerHTML:'<style>'+scopeCss(s.textContent,'.docscope')+'</style>').join('');d.querySelectorAll('style').forEach(s=>s.remove());return st+d.body.innerHTML;}
+function scopeCss(css,sc){try{const s=new CSSStyleSheet();s.replaceSync(css.replace(/@import[^;]*;/gi,''));const walk=rules=>[...rules].map(r=>{if(r.selectorText!=null){const sel=r.selectorText.split(',').map(x=>{x=x.trim();if(x.startsWith(sc))return x;if(/^(html|body|:root)$/i.test(x))return sc;return sc+' '+x.replace(/^(html|body|:root)\s+/i,'')}).join(',');return sel+'{'+r.style.cssText+'}'}if(r.media)return'@media '+r.media.mediaText+'{'+walk(r.cssRules)+'}';if(r.cssRules)return'';return r.cssText}).join('');return walk(s.cssRules)}catch(e){return''}}

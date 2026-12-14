@@ -13,7 +13,7 @@ const slstyle=document.createElement('style');slstyle.textContent=`
 .hdl{position:absolute;width:12px;height:12px;background:#fff;border:2px solid #e8251a;border-radius:2px;z-index:50;margin:-6px 0 0 -6px}
 .sthumbs{display:grid;gap:12px;padding:12px 14px}
 .sthumb{position:relative;border:2px solid transparent;border-radius:4px;cursor:pointer;background:var(--desk);overflow:hidden;padding:0;display:block;width:100%}
-.sthumb.on{border-color:var(--acc)}.sthumb .n{position:absolute;left:4px;top:2px;font-size:11px;color:var(--mute);z-index:2;background:var(--panel);padding:0 4px;border-radius:3px}
+.sthumb.on{border-color:var(--acc-t)}.sthumb .n{position:absolute;left:4px;top:2px;font-size:11px;color:var(--mute);z-index:2;background:var(--panel);padding:0 4px;border-radius:3px}
 .notes{width:min(100%,960px);flex:none}.notes textarea{width:100%;height:84px;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:8px 10px;font:14px Inter,sans-serif;resize:vertical}
 .show{position:fixed;inset:0;background:#000;z-index:200;display:grid;place-items:center;cursor:none}
 .show .pslide{box-shadow:none;transition:opacity .35s}.show .bar{position:fixed;bottom:0;left:0;height:3px;background:#e8251a;transition:width .3s}
@@ -174,7 +174,8 @@ function slidesEditor(tab,deck,opt={}){tab.kind='slides';tab.kindLabel=opt.label
  // slideshow
  function slideshow(from){commitEdit();const order=deck.slides.map((s,i)=>i).filter(i=>!deck.slides[i].hidden||i===from);let k=Math.max(0,order.indexOf(from));const ov=h('div',{class:'show',tabindex:0});const bar=h('div',{class:'bar'});const cnt=h('div',{class:'cnt'});const nt=h('div',{class:'snotes'});ov.append(bar,cnt,nt);document.body.append(ov);
   const show=()=>{[...ov.querySelectorAll('.pslide')].forEach(x=>x.remove());const s=deck.slides[order[k]];const w=innerWidth,hh=innerHeight;const sc=Math.min(w/deck.w,hh/deck.h);ov.insertAdjacentHTML('afterbegin',renderSlideHTML(s,deck));const p=ov.querySelector('.pslide');p.style.position='absolute';p.style.left=(w-deck.w*sc)/2+'px';p.style.top=(hh-deck.h*sc)/2+'px';p.style.transform=`scale(${sc})`;p.style.opacity=0;requestAnimationFrame(()=>p.style.opacity=1);bar.style.width=((k+1)/order.length*100)+'%';cnt.textContent=`${k+1} / ${order.length}`;nt.textContent=s.notes||'No notes for this slide.'};
-  const end=()=>{ov.remove();document.removeEventListener('keydown',kd);removeEventListener('resize',show);try{document.fullscreenElement&&document.exitFullscreen()}catch{}cur=order[k]??cur;render()};
+  const end=()=>{ov.remove();ov.__end=null;document.removeEventListener('keydown',kd);removeEventListener('resize',show);try{document.fullscreenElement&&document.exitFullscreen()}catch{}cur=order[k]??cur;render()};
+  ov.__end=end;
   const kd=e=>{if(['ArrowRight','ArrowDown','PageDown',' ','Enter','n','N'].includes(e.key)){e.preventDefault();if(e.key==='n'||e.key==='N'){ov.classList.toggle('n');return}if(k<order.length-1){k++;show()}else end()}else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();if(k>0){k--;show()}}else if(e.key==='Escape')end();else if(e.key==='Home'){k=0;show()}else if(e.key==='End'){k=order.length-1;show()}else if(e.key==='b'||e.key==='B'){const p=ov.querySelector('.pslide');p.style.visibility=p.style.visibility==='hidden'?'':'hidden'}};
   document.addEventListener('keydown',kd);addEventListener('resize',show);ov.addEventListener('click',e=>{if(e.clientX<innerWidth/4){if(k>0){k--;show()}}else if(k<order.length-1){k++;show()}else end()});try{ov.requestFullscreen&&ov.requestFullscreen().catch(()=>{})}catch{}show();ov.focus();toast('Arrows or click to advance · N notes · B blank · Esc exit')}
  // ribbon
