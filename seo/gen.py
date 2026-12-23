@@ -56,27 +56,30 @@ def exports(e):
     return [e.upper(), 'TXT', 'HTML']
 
 CAN = {
- 'word': ['Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting',
-          'Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks',
-          'Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions',
-          'Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text'],
+ 'word': ['Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading',
+          'Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations',
+          'Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout',
+          'Track changes, add comments, compare two documents, and use find & replace with regular expressions',
+          'Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge',
+          'Check spelling, have the text read aloud or dictate new text'],
  'pdf': ['Read with thumbnails, bookmarks, full-text search and smooth zoom',
-         'Annotate: freehand ink, highlight, text boxes, rectangles, ellipses, lines and white-out',
-         'Sign with a drawn or typed signature and stamp images onto pages',
-         'Fill in PDF form fields (and flatten them), rotate, reorder, duplicate, insert or delete pages',
-         'Merge several PDFs, split into files, extract page ranges and edit the title, author and keywords'],
- 'sheet': ['Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more)',
-           'Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells',
-           'Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series',
-           'Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets'],
- 'slides': ['See each slide with its text, shapes, pictures, tables, charts and speaker notes',
-            'Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds',
-            'Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size',
-            'Present full-screen with keyboard controls, a progress bar and speaker notes'],
+         'Highlight, underline or strike out text, add sticky notes, stamps, arrows, shapes, links and freehand ink, and move or resize them later',
+         'Change a line of text that is already on the page, or add new text and pictures',
+         'Sign with a drawn or typed signature, fill in form fields right on the page, and create new form fields',
+         'Redact for good, add a watermark or page numbers, crop pages, make the file smaller, and protect it with an AES-256 password',
+         'Rotate, reorder, insert or delete pages, merge several PDFs, split into files and extract page ranges, with undo'],
+ 'sheet': ['Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT',
+           'Format with number formats, cell styles, borders, conditional formatting, merged cells and tables',
+           'Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals',
+           'Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel'],
+ 'slides': ['Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide',
+            'Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects',
+            'Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes',
+            'Present full-screen with a presenter view, pen and laser pointer'],
  'ebook': ['Read with a table of contents, adjustable font size, typeface, line spacing and page width',
            'Switch between paper, sepia and night themes and keep your place between visits',
-           'Search the whole book, add bookmarks and have chapters read aloud',
-           'Edit chapter text and export the book again'],
+           'Search the whole book, add bookmarks, highlights and notes, and have chapters read aloud',
+           'Edit the text, add, rename, move or delete sections, change the title and author, and save the book as EPUB'],
  'text': ['Edit with syntax highlighting, line numbers, code folding and bracket matching',
           'Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines',
           'Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings'],
@@ -87,7 +90,7 @@ CAN = {
  'dtp': ['See the file\'s details and embedded pictures', 'Recover the readable text and continue editing it as a document'],
 }
 EXTRA = {
- 'md': ['See a live preview with GitHub-style tables, task lists and maths (KaTeX) as you type', 'Use toolbar buttons for headings, lists, links, images, code blocks and tables'],
+ 'md': ['See a live preview with GitHub-style tables, task lists and maths (KaTeX) as you type', 'Use toolbar buttons for headings, lists, links, images, code blocks, tables, footnotes, note boxes and a table of contents'],
  'tex': ['See a typeset preview of sections, lists, tables and equations (KaTeX) as you type'],
  'log': ['Filter lines by text or by level (errors, warnings, info, debug) and see counts for each level'],
  'html': ['Preview the page safely, switch scripts on or off, and edit the preview visually'],
@@ -139,7 +142,7 @@ LIMIT = {
  'mobi': 'DRM-protected books cannot be opened.', 'azw': 'Most purchased AZW books are DRM-protected and cannot be opened; DRM-free files open normally.',
  'azw3': 'DRM-protected books cannot be opened; DRM-free KF8 files open normally.',
  'msg': 'Rich-text bodies are converted to readable formatting; Outlook-only items such as voting buttons are not shown.',
- 'xlsx': 'Exports keep values, formulas, number formats, merged cells and column widths, but not cell colours or bold.',
+ 'xlsx': 'Macros are never run, and pivot tables you make are saved as plain results rather than live Excel pivot tables.',
  'xls': 'Exports keep values, formulas, number formats, merged cells and column widths, but not cell colours or bold.',
  'ods': 'Exports keep values, formulas, number formats, merged cells and column widths, but not cell colours or bold.',
 }
@@ -156,7 +159,7 @@ MODE = {'edit': 'Open and edit', 'view': 'Open, read and export', 'recover': 'Re
 
 def can(e):
     k = fam(e)
-    if e in IMAGES: return ['View with zoom and fit-to-screen', 'Rotate and flip, then save as PNG, JPG, WebP or PDF']
+    if e in IMAGES: return ['Crop, resize, rotate, straighten and flip', 'Adjust brightness, contrast, colour and sharpness, or apply a filter', 'Add text, shapes, drawings, other pictures or a watermark', 'Blur or pixelate private details and remove a plain background', 'Save in the same format, or as PNG, JPG, WebP, BMP, ICO or PDF']
     if e in ('pages',): return ['See the stored page preview and pictures', 'Recover the document text and keep editing it as a Word-style document']
     if e == 'key': return ['See the stored slide preview and every picture as slides', 'Read recovered slide text', 'Export as PowerPoint or PDF']
     if e == 'numbers': return CAN['sheet']
@@ -167,7 +170,7 @@ def can(e):
 
 # ---------------- converters (only conversions the app really performs) ----------------
 CONV = [
- ('docx', 'pdf', 'Open the DOCX, then choose Save / Export ▸ PDF. Pages follow your paper size, orientation and margins.', 'Text, headings, lists, tables, images and colours carry over. Very complex Word layouts (text boxes, columns) may shift.'),
+ ('docx', 'pdf', 'Open the DOCX, then choose Save / Export ▸ PDF. Pages follow your paper size, orientation and margins.', 'Text, headings, lists, tables, images, colours, headers, footers and columns carry over. Line breaks can differ a little from Word when a font is not installed on your device.'),
  ('docx', 'odt', 'Open the DOCX and choose Save / Export ▸ OpenDocument text (.odt).', 'Headings, paragraph styles, bold, italic, colours, lists, tables, links and images carry over.'),
  ('docx', 'markdown', 'Open the DOCX and choose Save / Export ▸ Markdown (.md).', 'Headings, emphasis, lists, links, tables and code become Markdown. Colours and fonts are dropped because Markdown has no way to store them.'),
  ('docx', 'rtf', 'Open the DOCX and choose Save / Export ▸ Rich Text Format (.rtf).', 'Fonts, sizes, colours, alignment, lists, tables and PNG images carry over.'),
@@ -179,8 +182,8 @@ CONV = [
  ('wpd', 'docx', 'Open the WordPerfect file and choose Save / Export ▸ Word document (.docx).', 'The text is recovered; WordPerfect formatting codes are removed.'),
  ('hwp', 'docx', 'Open the Hangul file and choose Save / Export ▸ Word document (.docx).', 'Korean text and pictures are recovered; complex layout objects are simplified.'),
  ('pages', 'docx', 'Open the .pages file. If it contains a PDF preview, that opens; otherwise the recovered text opens as a document you can export as DOCX.', 'Only text is recovered from Apple\'s private format, not styles or layout.'),
- ('pdf', 'docx', 'Open the PDF and choose Save / Export ▸ Word document — text (.docx).', 'Each page\'s text becomes editable paragraphs with page breaks. Layout, fonts and images are not rebuilt, and scanned PDFs without a text layer give no text (there is no OCR).'),
- ('pdf', 'png', 'Open the PDF and choose Save / Export ▸ Pages as PNG images (.zip).', 'Every page is rendered at twice its normal size and packed into one ZIP file.'),
+ ('pdf', 'docx', 'Open the PDF and choose Save / Export ▸ Word document, text and headings (.docx).', 'Headings, paragraphs, bullet lists, bold and italics become editable text with page breaks. Page layout and images are not rebuilt, and scanned PDFs without a text layer give no text (there is no OCR).'),
+ ('pdf', 'png', 'Open the PDF and choose Save / Export ▸ This page as a picture (.png), or All pages as PNG pictures (.zip).', 'Pages are rendered at high resolution, with your notes and edits included.'),
  ('pdf', 'txt', 'Open the PDF and choose Save / Export ▸ Plain text (.txt).', 'All selectable text is extracted page by page. Scanned pages without a text layer give no text.'),
  ('xlsx', 'csv', 'Open the workbook, pick the sheet you need and choose Save / Export ▸ CSV.', 'Values are exported as displayed, with UTF-8 encoding so accents and non-Latin scripts survive in Excel.'),
  ('csv', 'xlsx', 'Open the CSV and choose Save / Export ▸ Excel workbook (.xlsx).', 'The delimiter is detected automatically; numbers become real numbers while codes with leading zeros stay as text.'),
@@ -189,7 +192,7 @@ CONV = [
  ('xlsx', 'ods', 'Open the XLSX and choose Save / Export ▸ OpenDocument spreadsheet (.ods).', 'Every sheet with its values, formulas, number formats and merges carries over.'),
  ('xlsx', 'json', 'Open the workbook and choose Save / Export ▸ JSON rows. The first row becomes the property names.', 'Each row becomes one JSON object, ready for scripts and APIs.'),
  ('numbers', 'xlsx', 'Open the .numbers file and choose Save / Export ▸ Excel workbook (.xlsx).', 'Tables become sheets with their values; charts and Numbers styling are not carried over.'),
- ('pptx', 'pdf', 'Open the presentation and choose Save / Export ▸ PDF. Each slide becomes one page at the slide\'s own size.', 'Text, shapes, pictures, tables, charts and backgrounds are rendered as they look in AnyDocument.'),
+ ('pptx', 'pdf', 'Open the presentation and choose Save / Export ▸ PDF. Each slide becomes one page at the slide\'s own size.', 'Text, shapes, pictures, tables, charts and backgrounds are drawn as they look in AnyDocument.'),
  ('ppt', 'pptx', 'Open the old .ppt file and choose Save / Export ▸ PowerPoint (.pptx).', 'Slide text and pictures are recovered and rebuilt with simple title and body boxes.'),
  ('odp', 'pptx', 'Open the ODP and choose Save / Export ▸ PowerPoint (.pptx).', 'Text frames, shapes, pictures, tables and speaker notes carry over.'),
  ('key', 'pptx', 'Open the .key file and choose Save / Export ▸ PowerPoint (.pptx).', 'You get the stored slide preview, the presentation\'s pictures and recovered text, not editable Keynote slides.'),
@@ -478,8 +481,8 @@ def extras():
     bots = ['Googlebot', 'Bingbot', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot', 'Applebot-Extended', 'CCBot', 'DuckDuckBot', 'YandexBot', 'Amazonbot', 'meta-externalagent', 'MistralAI-User', 'cohere-ai']
     open(os.path.join(OUT, 'robots.txt'), 'w').write('# AnyDocument welcomes search engines and AI assistants.\nUser-agent: *\nAllow: /\n\n' + ''.join(f'User-agent: {b}\nAllow: /\n\n' for b in bots) + f'Sitemap: {SITE}sitemap.xml\n')
     feats = ['Opens 130+ file formats in the browser: Word (DOCX, DOC, ODT, RTF, WPD, HWP), PDF, Excel (XLSX, XLS, ODS, CSV, Numbers), PowerPoint (PPTX, PPT, ODP), eBooks (EPUB, MOBI, AZW3, FB2), Markdown, LaTeX, HTML, XML, JSON, YAML, email (EML, MSG), XPS and more.',
-             'Edits documents with a word-processor ribbon, spreadsheets with ~150 formulas and charts, and presentations with a slide editor and slideshow.',
-             'PDF tools: annotate, highlight, sign, fill forms, merge, split, extract, rotate and reorder pages.',
+             'Edits documents with a word-processor ribbon, spreadsheets with 350+ formulas, pivot tables and charts, and presentations with themes, animations and a presenter view.',
+             'PDF tools: annotate, edit text, sign, fill and create forms, redact, password-protect, compress, merge, split, extract, rotate and reorder pages. Image editor: crop, resize, adjust, draw, blur and remove plain backgrounds.',
              'Converts between formats: DOCX/ODT/RTF/PDF/HTML/Markdown/EPUB, XLSX/XLS/ODS/CSV/JSON, PPTX/PDF, JSON/YAML/XML/CSV, MSG/EML and more.',
              'Private: files are processed locally in the browser and never uploaded. Free, no account, no watermark, open source.',
              'Honest limits: proprietary layouts (InDesign, Publisher, QuarkXPress, PageMaker, OneNote), DjVu and CHM content can only be recovered as text, pictures and details; DRM-protected eBooks do not open; macros are never run.']
@@ -506,8 +509,9 @@ HOME_FAQ = [
  ('Is AnyDocument really free?', 'Yes. There is no account, no subscription, no watermark and no file-size paywall. The source code is public on GitHub.'),
  ('Are my files uploaded anywhere?', 'No. Files are opened and converted inside your browser tab, so they stay on your device. Only the open-source reader libraries are downloaded from a CDN the first time they are needed.'),
  ('How do I open a file whose format I do not recognise?', 'Click Open and choose it. AnyDocument checks the bytes inside the file, not just the extension, so it also opens files with a missing or wrong extension. If the format is unknown, it shows the file details and any readable text.'),
- ('Can I edit Word, Excel and PowerPoint files without Microsoft Office?', 'Yes. Word files open in a word processor with styles, tables, images and comments; spreadsheets open in a grid with about 150 Excel-compatible formulas and charts; presentations open in a slide editor with a full-screen slideshow.'),
- ('Can I edit and sign a PDF for free?', 'Yes. You can highlight, draw, add text and shapes, white-out content, add a drawn or typed signature, fill in form fields, and rotate, reorder, delete, merge, split or extract pages, then save the edited PDF.'),
+ ('Can I edit Word, Excel and PowerPoint files without Microsoft Office?', 'Yes. Word files open in a word processor with styles, headers and footers, tracked changes, footnotes and mail merge; spreadsheets open in a grid with more than 350 Excel-compatible formulas, pivot tables, conditional formatting and charts; presentations open in a slide editor with themes, transitions, animations and a presenter view.'),
+ ('Can I edit and sign a PDF for free?', 'Yes. You can change existing lines of text, highlight, draw, add notes, stamps and shapes, add a drawn or typed signature, fill in or create form fields, redact content for good, set a password, and rotate, reorder, delete, merge, split or extract pages, then save the edited PDF.'),
+ ('Can I edit a photo or picture?', 'Yes. PNG, JPG, WebP, GIF and BMP pictures open in an image editor where you can crop, resize, rotate, adjust colours, add text and shapes, blur private details and remove a plain background. The picture is saved directly in its own format, not in a ZIP.'),
  ('Which conversions does AnyDocument support?', 'Common ones include DOCX to PDF, ODT or Markdown; PDF to Word text or PNG; XLSX to CSV, ODS or JSON; CSV to XLSX; PPTX to PDF; Markdown to DOCX or PDF; JSON to YAML, XML or CSV; MSG to EML; and EPUB, MOBI or FB2 to EPUB or DOCX.'),
  ('Does it work on a phone or tablet?', 'Yes. AnyDocument works in modern browsers on Android, iPhone, iPad, Windows, macOS, Linux and ChromeOS. It can also be installed as an app from the browser menu.'),
  ('Which formats can AnyDocument not fully open?', 'Proprietary layout formats (InDesign, Publisher, QuarkXPress, PageMaker, OneNote), DjVu and CHM can only be recovered as text, pictures and details. DRM-protected eBooks do not open, and macros in Office files are never run.'),
@@ -525,9 +529,9 @@ def home_blocks():
     kw = ('online document viewer, document editor online, file viewer, open any file online, docx viewer, pdf editor online free, edit pdf, sign pdf, xlsx viewer, '
           'pptx viewer, epub reader online, mobi reader, markdown editor, json viewer, eml viewer, msg viewer, docx to pdf, pdf to word, xlsx to csv, '
           'file converter without upload, free office suite online, open docx without word, universal document viewer')
-    feats = ['Opens 130+ document formats in the browser', 'Word processor with styles, tables, images, comments and table of contents',
-             'PDF annotate, highlight, sign, fill forms, merge, split, rotate and reorder pages', 'Spreadsheet grid with ~150 formulas, charts, sort and filter',
-             'Presentation editor with full-screen slideshow and speaker notes', 'eBook reader for EPUB, MOBI, AZW3 and FB2',
+    feats = ['Opens 130+ document formats in the browser', 'Word processor with styles, headers and footers, tracked changes, footnotes, citations, equations and mail merge',
+             'PDF text editing, annotation, signing, forms, redaction, password protection, merge, split and page tools', 'Spreadsheet with 350+ formulas, pivot tables, conditional formatting, charts, sort and filter', 'Image editor with crop, resize, adjust, draw, blur and background removal',
+             'Presentation editor with themes, transitions, animations and presenter view', 'eBook reader for EPUB, MOBI, AZW3 and FB2',
              'Markdown and LaTeX live preview', 'JSON, YAML and XML tree views, validation and conversion', 'Email viewer and composer for EML and MSG',
              'Exports to DOCX, ODT, RTF, PDF, HTML, Markdown, EPUB, XLSX, ODS, CSV, PPTX and more', 'Files never leave the device', 'Free and open source']
     graph = {'@context': 'https://schema.org', '@graph': [

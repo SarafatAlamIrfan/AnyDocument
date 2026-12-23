@@ -2,7 +2,25 @@
 
 Release QA, December 2026. Covers the app (`index.html`), the 179 landing pages, and deployment config.
 
-## Scope and method
+## Editor release, 24 December 2026
+
+The word processor, spreadsheet, presentation, PDF, image, Markdown/code and eBook editors were rebuilt. Automated browser tests drive each editor, save the file, then check it with independent tools (python-docx, openpyxl, python-pptx, pikepdf, pypdf, qpdf, Poppler, LibreOffice).
+
+| Editor | Checks | Result |
+|---|---|---|
+| Formula engine | 119 | Pass |
+| Word processor | 60 | Pass |
+| Spreadsheet | 73 | Pass |
+| Presentations | 29 | Pass |
+| PDF (text editing, marks, forms, redaction, rotation, bookmarks, passwords) | 26, plus 6 encryption variants | Pass |
+| Image editor | 39 | Pass |
+| Markdown, code, eBook | 16 | Pass |
+| All sample formats, every export | 29 files | Pass |
+| Script injection files | 12 | All blocked |
+| Security policy (CSP) | Documents, sheets, slides, PDFs, pictures | 0 violations |
+| Landing pages, desktop and phone | 181 | 0 problems |
+
+## Scope and method (first release)
 
 | Area | What was tested | Result |
 |---|---|---|
@@ -24,7 +42,7 @@ Release QA, December 2026. Covers the app (`index.html`), the 179 landing pages,
 |---|---|---|---|
 | 1 | High (security) | EPUB chapters ran inline event handlers (`onerror`) in the app origin | All rich and eBook HTML now sanitized on load |
 | 2 | High (security) | `<style>` in Markdown restyled the whole app (could hide every button) | Markdown preview forbids `style/link/meta/base/form`; document CSS in editors/readers is scoped to the document |
-| 3 | High | In the claude.ai viewer, images other than PNG/JPG/WebP/GIF downloaded as `.zip`; zips were built before even trying | Save tries the real file first; images the viewer refuses are converted to PNG; only non-image formats fall back to `.zip`, labelled in the Save menu |
+| 3 | High | In some embedded viewers, images other than PNG/JPG/WebP/GIF downloaded as `.zip`; zips were built before even trying | Save tries the real file first; images the viewer refuses are converted to PNG; only non-image formats fall back to `.zip`, labelled in the Save menu |
 | 4 | Medium | Editing a JPG/WebP and pressing Save produced a PNG | Default save keeps the source format; "Original file, unedited" labelled clearly |
 | 5 | Medium | Markdown export of Word files contained hundreds of KB of CSS | Turndown drops `style/script` |
 | 6 | Medium | `.ini`/`.toml` opened as JSON, `.svg/.rss/.opml/.plist/.jsonl` as plain XML/JSON (SVG lost its image preview) | Known text extensions now win over content sniffing |

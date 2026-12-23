@@ -20,7 +20,6 @@ const LIBS={
  pdfjs:['pdfjs-dist@3.11.174/build/pdf.min.js','pdfjs-dist@3.11.174/build/pdf.worker.min.js'],
  pdflib:['pdf-lib@1.17.1/dist/pdf-lib.min.js'],
  mammoth:['mammoth@1.8.0/mammoth.browser.min.js'],
- docxpreview:['jszip@3.10.1/dist/jszip.min.js','docx-preview@0.3.7/dist/docx-preview.min.js'],
  xlsx:['xlsx@0.18.5/dist/xlsx.full.min.js'],
  marked:['marked@12.0.2/marked.min.js'],
  purify:['dompurify@3.5.1/dist/purify.min.js'],
@@ -29,7 +28,7 @@ const LIBS={
  pako:['pako@2.1.0/dist/pako.min.js'],
  katex:['katex@0.16.11/dist/katex.min.css','katex@0.16.11/dist/katex.min.js','katex@0.16.11/dist/contrib/auto-render.min.js'],
  html2pdf:['html2pdf.js@0.10.1/dist/html2pdf.bundle.min.js'],
- pptxgen:['pptxgenjs@3.12.0/dist/pptxgen.bundle.js'],
+
  cm:['codemirror@5.65.16/lib/codemirror.css','codemirror@5.65.16/lib/codemirror.js','codemirror@5.65.16/addon/search/searchcursor.js','codemirror@5.65.16/addon/mode/simple.js','codemirror@5.65.16/addon/mode/overlay.js','codemirror@5.65.16/addon/mode/multiplex.js','codemirror@5.65.16/addon/edit/matchbrackets.js','codemirror@5.65.16/addon/edit/closebrackets.js','codemirror@5.65.16/addon/fold/foldcode.js','codemirror@5.65.16/addon/fold/foldgutter.js','codemirror@5.65.16/addon/fold/foldgutter.css','codemirror@5.65.16/addon/fold/brace-fold.js','codemirror@5.65.16/addon/fold/xml-fold.js','codemirror@5.65.16/addon/fold/indent-fold.js','codemirror@5.65.16/addon/fold/markdown-fold.js','codemirror@5.65.16/mode/xml/xml.js','codemirror@5.65.16/mode/javascript/javascript.js','codemirror@5.65.16/mode/css/css.js','codemirror@5.65.16/mode/htmlmixed/htmlmixed.js','codemirror@5.65.16/mode/markdown/markdown.js','codemirror@5.65.16/mode/yaml/yaml.js','codemirror@5.65.16/mode/stex/stex.js','codemirror@5.65.16/mode/python/python.js','codemirror@5.65.16/mode/sql/sql.js','codemirror@5.65.16/mode/shell/shell.js','codemirror@5.65.16/mode/clike/clike.js','codemirror@5.65.16/mode/properties/properties.js','codemirror@5.65.16/mode/toml/toml.js','codemirror@5.65.16/mode/rst/rst.js','codemirror@5.65.16/mode/php/php.js','codemirror@5.65.16/mode/ruby/ruby.js','codemirror@5.65.16/mode/go/go.js','codemirror@5.65.16/mode/rust/rust.js','codemirror@5.65.16/mode/powershell/powershell.js','codemirror@5.65.16/mode/diff/diff.js']
 };
 const _loaded={};
@@ -37,7 +36,7 @@ function loadOne(path){return _loaded[path]||(_loaded[path]=new Promise((res,rej
 async function need(...names){for(const n of names)for(const p of LIBS[n])await loadOne(p);}
 
 /* ---- UI helpers ---- */
-function toast(msg,kind){const t=h('div',{class:'toast'+(kind==='err'?' err':''),text:msg});$('#toasts').append(t);setTimeout(()=>t.remove(),kind==='err'?6000:3200);}
+function toast(msg,kind){const lt=$('#toasts').lastElementChild;if(lt&&lt.textContent===msg)lt.remove();const t=h('div',{class:'toast'+(kind==='err'?' err':''),text:msg});$('#toasts').append(t);setTimeout(()=>t.remove(),kind==='err'?6000:3200);}
 let busyN=0;function busy(on,msg){busyN+=on?1:-1;if(busyN<0)busyN=0;$('#busy').classList.toggle('on',busyN>0);if(msg)$('#busy span').textContent=msg;else if(on)$('#busy span').textContent='Working…';}
 async function withBusy(msg,fn){busy(true,msg);await sleep(20);try{return await fn()}catch(e){console.error(e);toast(e.message||String(e),'err')}finally{busy(false)}}
 function modal({title,body,buttons=[{label:'Close',value:null}],wide,onOpen}){return new Promise(res=>{const w=$('#modalwrap');w.innerHTML='';const mb=h('div',{class:'mb'});if(typeof body==='string')mb.innerHTML=body;else if(body)mb.append(body);
@@ -55,7 +54,7 @@ function pickFile(accept,multiple){return new Promise(res=>{const i=h('input',{t
 const readAsDataURL=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)});
 
 /* ---- ribbon builders ---- */
-function rb(icon,title,fn,label){const b=h('button',{class:'rb',title,'aria-label':title,type:'button'},h('i',{class:icon}),label?h('span',{text:label}):null);b.addEventListener('mousedown',e=>e.preventDefault());b.onclick=fn;return b;}
+function rb(icon,title,fn,label){const b=h('button',{class:'rb',title,'aria-label':label&&!title.toLowerCase().includes(String(label).toLowerCase())?label+': '+title:title,type:'button'},h('i',{class:icon}),label?h('span',{text:label}):null);b.addEventListener('mousedown',e=>e.preventDefault());b.onclick=fn;return b;}
 function grp(...k){return h('div',{class:'grp'},...k)}
 function rsel(opts,fn,title,val){const s=h('select',{title,'aria-label':title},opts.map(o=>{const[v,l]=Array.isArray(o)?o:[o,o];return h('option',{value:v,text:l,selected:String(v)===String(val)?true:null})}));s.onchange=()=>fn(s.value,s);return s;}
 function rcolor(icon,title,init,fn){const w=h('span',{class:'cpick',title});const b=h('span',{class:'rb',style:'--c:'+init},h('i',{class:icon}));const i=h('input',{type:'color',value:init,'aria-label':title});i.oninput=()=>{b.style.setProperty('--c',i.value)};i.onchange=()=>fn(i.value);w.append(b,i);w.apply=()=>fn(i.value);return w;}

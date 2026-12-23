@@ -7,8 +7,8 @@
 
 ## Key facts
 - Opens 130+ file formats in the browser: Word (DOCX, DOC, ODT, RTF, WPD, HWP), PDF, Excel (XLSX, XLS, ODS, CSV, Numbers), PowerPoint (PPTX, PPT, ODP), eBooks (EPUB, MOBI, AZW3, FB2), Markdown, LaTeX, HTML, XML, JSON, YAML, email (EML, MSG), XPS and more.
-- Edits documents with a word-processor ribbon, spreadsheets with ~150 formulas and charts, and presentations with a slide editor and slideshow.
-- PDF tools: annotate, highlight, sign, fill forms, merge, split, extract, rotate and reorder pages.
+- Edits documents with a word-processor ribbon, spreadsheets with 350+ formulas, pivot tables and charts, and presentations with themes, animations and a presenter view.
+- PDF tools: annotate, edit text, sign, fill and create forms, redact, password-protect, compress, merge, split, extract, rotate and reorder pages. Image editor: crop, resize, adjust, draw, blur and remove plain backgrounds.
 - Converts between formats: DOCX/ODT/RTF/PDF/HTML/Markdown/EPUB, XLSX/XLS/ODS/CSV/JSON, PPTX/PDF, JSON/YAML/XML/CSV, MSG/EML and more.
 - Private: files are processed locally in the browser and never uploaded. Free, no account, no watermark, open source.
 - Honest limits: proprietary layouts (InDesign, Publisher, QuarkXPress, PageMaker, OneNote), DjVu and CHM content can only be recovered as text, pictures and details; DRM-protected eBooks do not open; macros are never run.
@@ -153,7 +153,7 @@
 - [Bitmap Image (.bmp)](https://anydocument.vercel.app/open-bmp-file-online.html): Open and edit; saves as PNG, JPG, WebP, PDF
 
 ## Converter pages
-- [Word (DOCX) to PDF](https://anydocument.vercel.app/docx-to-pdf-converter.html): Text, headings, lists, tables, images and colours carry over. Very complex Word layouts (text boxes, columns) may shift.
+- [Word (DOCX) to PDF](https://anydocument.vercel.app/docx-to-pdf-converter.html): Text, headings, lists, tables, images, colours, headers, footers and columns carry over. Line breaks can differ a little from Word when a font is not installed on your device.
 - [Word (DOCX) to ODT](https://anydocument.vercel.app/docx-to-odt-converter.html): Headings, paragraph styles, bold, italic, colours, lists, tables, links and images carry over.
 - [Word (DOCX) to Markdown](https://anydocument.vercel.app/docx-to-markdown-converter.html): Headings, emphasis, lists, links, tables and code become Markdown. Colours and fonts are dropped because Markdown has no way to store them.
 - [Word (DOCX) to RTF](https://anydocument.vercel.app/docx-to-rtf-converter.html): Fonts, sizes, colours, alignment, lists, tables and PNG images carry over.
@@ -165,8 +165,8 @@
 - [WPD to Word (DOCX)](https://anydocument.vercel.app/wpd-to-docx-converter.html): The text is recovered; WordPerfect formatting codes are removed.
 - [HWP to Word (DOCX)](https://anydocument.vercel.app/hwp-to-docx-converter.html): Korean text and pictures are recovered; complex layout objects are simplified.
 - [Pages to Word (DOCX)](https://anydocument.vercel.app/pages-to-docx-converter.html): Only text is recovered from Apple's private format, not styles or layout.
-- [PDF to Word (DOCX)](https://anydocument.vercel.app/pdf-to-docx-converter.html): Each page's text becomes editable paragraphs with page breaks. Layout, fonts and images are not rebuilt, and scanned PDFs without a text layer give no text (there is no OCR).
-- [PDF to PNG](https://anydocument.vercel.app/pdf-to-png-converter.html): Every page is rendered at twice its normal size and packed into one ZIP file.
+- [PDF to Word (DOCX)](https://anydocument.vercel.app/pdf-to-docx-converter.html): Headings, paragraphs, bullet lists, bold and italics become editable text with page breaks. Page layout and images are not rebuilt, and scanned PDFs without a text layer give no text (there is no OCR).
+- [PDF to PNG](https://anydocument.vercel.app/pdf-to-png-converter.html): Pages are rendered at high resolution, with your notes and edits included.
 - [PDF to Text](https://anydocument.vercel.app/pdf-to-txt-converter.html): All selectable text is extracted page by page. Scanned pages without a text layer give no text.
 - [XLSX to CSV](https://anydocument.vercel.app/xlsx-to-csv-converter.html): Values are exported as displayed, with UTF-8 encoding so accents and non-Latin scripts survive in Excel.
 - [CSV to Excel (XLSX)](https://anydocument.vercel.app/csv-to-xlsx-converter.html): The delimiter is detected automatically; numbers become real numbers while codes with leading zeros stay as text.
@@ -175,7 +175,7 @@
 - [XLSX to ODS](https://anydocument.vercel.app/xlsx-to-ods-converter.html): Every sheet with its values, formulas, number formats and merges carries over.
 - [XLSX to JSON](https://anydocument.vercel.app/xlsx-to-json-converter.html): Each row becomes one JSON object, ready for scripts and APIs.
 - [Numbers to Excel (XLSX)](https://anydocument.vercel.app/numbers-to-xlsx-converter.html): Tables become sheets with their values; charts and Numbers styling are not carried over.
-- [PPTX to PDF](https://anydocument.vercel.app/pptx-to-pdf-converter.html): Text, shapes, pictures, tables, charts and backgrounds are rendered as they look in AnyDocument.
+- [PPTX to PDF](https://anydocument.vercel.app/pptx-to-pdf-converter.html): Text, shapes, pictures, tables, charts and backgrounds are drawn as they look in AnyDocument.
 - [PPT to PowerPoint (PPTX)](https://anydocument.vercel.app/ppt-to-pptx-converter.html): Slide text and pictures are recovered and rebuilt with simple title and body boxes.
 - [ODP to PowerPoint (PPTX)](https://anydocument.vercel.app/odp-to-pptx-converter.html): Text frames, shapes, pictures, tables and speaker notes carry over.
 - [Keynote to PowerPoint (PPTX)](https://anydocument.vercel.app/key-to-pptx-converter.html): You get the stored slide preview, the presentation's pictures and recovered text, not editable Keynote slides.

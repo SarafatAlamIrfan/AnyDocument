@@ -7,8 +7,8 @@
 
 ## Key facts
 - Opens 130+ file formats in the browser: Word (DOCX, DOC, ODT, RTF, WPD, HWP), PDF, Excel (XLSX, XLS, ODS, CSV, Numbers), PowerPoint (PPTX, PPT, ODP), eBooks (EPUB, MOBI, AZW3, FB2), Markdown, LaTeX, HTML, XML, JSON, YAML, email (EML, MSG), XPS and more.
-- Edits documents with a word-processor ribbon, spreadsheets with ~150 formulas and charts, and presentations with a slide editor and slideshow.
-- PDF tools: annotate, highlight, sign, fill forms, merge, split, extract, rotate and reorder pages.
+- Edits documents with a word-processor ribbon, spreadsheets with 350+ formulas, pivot tables and charts, and presentations with themes, animations and a presenter view.
+- PDF tools: annotate, edit text, sign, fill and create forms, redact, password-protect, compress, merge, split, extract, rotate and reorder pages. Image editor: crop, resize, adjust, draw, blur and remove plain backgrounds.
 - Converts between formats: DOCX/ODT/RTF/PDF/HTML/Markdown/EPUB, XLSX/XLS/ODS/CSV/JSON, PPTX/PDF, JSON/YAML/XML/CSV, MSG/EML and more.
 - Private: files are processed locally in the browser and never uploaded. Free, no account, no watermark, open source.
 - Honest limits: proprietary layouts (InDesign, Publisher, QuarkXPress, PageMaker, OneNote), DjVu and CHM content can only be recovered as text, pictures and details; DRM-protected eBooks do not open; macros are never run.
@@ -153,7 +153,7 @@
 - [Bitmap Image (.bmp)](https://anydocument.vercel.app/open-bmp-file-online.html): Open and edit; saves as PNG, JPG, WebP, PDF
 
 ## Converter pages
-- [Word (DOCX) to PDF](https://anydocument.vercel.app/docx-to-pdf-converter.html): Text, headings, lists, tables, images and colours carry over. Very complex Word layouts (text boxes, columns) may shift.
+- [Word (DOCX) to PDF](https://anydocument.vercel.app/docx-to-pdf-converter.html): Text, headings, lists, tables, images, colours, headers, footers and columns carry over. Line breaks can differ a little from Word when a font is not installed on your device.
 - [Word (DOCX) to ODT](https://anydocument.vercel.app/docx-to-odt-converter.html): Headings, paragraph styles, bold, italic, colours, lists, tables, links and images carry over.
 - [Word (DOCX) to Markdown](https://anydocument.vercel.app/docx-to-markdown-converter.html): Headings, emphasis, lists, links, tables and code become Markdown. Colours and fonts are dropped because Markdown has no way to store them.
 - [Word (DOCX) to RTF](https://anydocument.vercel.app/docx-to-rtf-converter.html): Fonts, sizes, colours, alignment, lists, tables and PNG images carry over.
@@ -165,8 +165,8 @@
 - [WPD to Word (DOCX)](https://anydocument.vercel.app/wpd-to-docx-converter.html): The text is recovered; WordPerfect formatting codes are removed.
 - [HWP to Word (DOCX)](https://anydocument.vercel.app/hwp-to-docx-converter.html): Korean text and pictures are recovered; complex layout objects are simplified.
 - [Pages to Word (DOCX)](https://anydocument.vercel.app/pages-to-docx-converter.html): Only text is recovered from Apple's private format, not styles or layout.
-- [PDF to Word (DOCX)](https://anydocument.vercel.app/pdf-to-docx-converter.html): Each page's text becomes editable paragraphs with page breaks. Layout, fonts and images are not rebuilt, and scanned PDFs without a text layer give no text (there is no OCR).
-- [PDF to PNG](https://anydocument.vercel.app/pdf-to-png-converter.html): Every page is rendered at twice its normal size and packed into one ZIP file.
+- [PDF to Word (DOCX)](https://anydocument.vercel.app/pdf-to-docx-converter.html): Headings, paragraphs, bullet lists, bold and italics become editable text with page breaks. Page layout and images are not rebuilt, and scanned PDFs without a text layer give no text (there is no OCR).
+- [PDF to PNG](https://anydocument.vercel.app/pdf-to-png-converter.html): Pages are rendered at high resolution, with your notes and edits included.
 - [PDF to Text](https://anydocument.vercel.app/pdf-to-txt-converter.html): All selectable text is extracted page by page. Scanned pages without a text layer give no text.
 - [XLSX to CSV](https://anydocument.vercel.app/xlsx-to-csv-converter.html): Values are exported as displayed, with UTF-8 encoding so accents and non-Latin scripts survive in Excel.
 - [CSV to Excel (XLSX)](https://anydocument.vercel.app/csv-to-xlsx-converter.html): The delimiter is detected automatically; numbers become real numbers while codes with leading zeros stay as text.
@@ -175,7 +175,7 @@
 - [XLSX to ODS](https://anydocument.vercel.app/xlsx-to-ods-converter.html): Every sheet with its values, formulas, number formats and merges carries over.
 - [XLSX to JSON](https://anydocument.vercel.app/xlsx-to-json-converter.html): Each row becomes one JSON object, ready for scripts and APIs.
 - [Numbers to Excel (XLSX)](https://anydocument.vercel.app/numbers-to-xlsx-converter.html): Tables become sheets with their values; charts and Numbers styling are not carried over.
-- [PPTX to PDF](https://anydocument.vercel.app/pptx-to-pdf-converter.html): Text, shapes, pictures, tables, charts and backgrounds are rendered as they look in AnyDocument.
+- [PPTX to PDF](https://anydocument.vercel.app/pptx-to-pdf-converter.html): Text, shapes, pictures, tables, charts and backgrounds are drawn as they look in AnyDocument.
 - [PPT to PowerPoint (PPTX)](https://anydocument.vercel.app/ppt-to-pptx-converter.html): Slide text and pictures are recovered and rebuilt with simple title and body boxes.
 - [ODP to PowerPoint (PPTX)](https://anydocument.vercel.app/odp-to-pptx-converter.html): Text frames, shapes, pictures, tables and speaker notes carry over.
 - [Keynote to PowerPoint (PPTX)](https://anydocument.vercel.app/key-to-pptx-converter.html): You get the stored slide preview, the presentation's pictures and recovered text, not editable Keynote slides.
@@ -210,14 +210,14 @@
 - Made by: Microsoft, Office 2007+
 - What it is: The default Word format since 2007: a ZIP package of XML parts holding text, styles, tables, images and comments.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 
 ### .doc — Microsoft Word 97–2003 Binary Document
 - Made by: Microsoft
 - What it is: The older binary Word format used from Word 97 to Word 2003, stored as an OLE compound file.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 - Limits: Legacy binary Word files: text, paragraphs, tables and pictures are recovered; original fonts and exact layout are simplified. Save as DOCX to keep editing.
 
@@ -225,7 +225,7 @@
 - Made by: Microsoft
 - What it is: A DOCX document that can also carry VBA macros. The content is identical to DOCX; only the macros differ.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 - Limits: Macros are never run, for your safety, and saving writes a macro-free file.
 
@@ -233,14 +233,14 @@
 - Made by: Microsoft
 - What it is: A Word template in Open XML form, used to start new documents with preset styles, layout and boilerplate text.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 
 ### .dot — Microsoft Word 97–2003 Template
 - Made by: Microsoft
 - What it is: The legacy binary Word template format that pairs with .doc files.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 - Limits: Legacy binary Word files: text, paragraphs, tables and pictures are recovered; original fonts and exact layout are simplified.
 
@@ -248,7 +248,7 @@
 - Made by: Microsoft
 - What it is: A Word template that can include VBA macros.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 - Limits: Macros are never run, for your safety, and saving writes a macro-free file.
 
@@ -256,42 +256,42 @@
 - Made by: OASIS standard (LibreOffice, OpenOffice, Google Docs)
 - What it is: The ISO-standard open word-processing format used by LibreOffice Writer and Apache OpenOffice, and supported by Google Docs and Word.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 
 ### .ott — OpenDocument Text Template
 - Made by: OASIS standard
 - What it is: A template for OpenDocument text files.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 
 ### .fodt — Flat OpenDocument Text
 - Made by: OASIS standard
 - What it is: An OpenDocument text file saved as one plain XML file instead of a ZIP package, handy for version control.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 
 ### .sxw — StarOffice / OpenOffice.org 1.x Writer
 - Made by: Sun Microsystems
 - What it is: The pre-OpenDocument writer format from StarOffice 6/7 and OpenOffice.org 1.x.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 
 ### .rtf — Rich Text Format
 - Made by: Microsoft
 - What it is: A cross-platform text format with formatting written as plain-text control words, readable by almost every word processor.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 
 ### .wpd — WordPerfect Document
 - Made by: Corel (originally WordPerfect Corp.)
 - What it is: The native WordPerfect format, still common in legal and government archives.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 - Limits: WordPerfect formatting codes are removed; the text is kept.
 
@@ -299,14 +299,14 @@
 - Made by: Microsoft Works or Kingsoft WPS Office
 - What it is: Either a Microsoft Works word-processor file or a WPS Office Writer document, depending on the program that made it.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 
 ### .hwp — Hangul Word Processor Document
 - Made by: Hancom
 - What it is: The binary format of Hancom Office Hangul, the standard word processor in South Korean government and schools.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 - Limits: Text and pictures are recovered; complex layout objects are simplified. HWP 3.0 files are not supported.
 
@@ -314,21 +314,21 @@
 - Made by: Hancom
 - What it is: The newer XML-based Hangul format (KS X 6101), packaged as a ZIP file.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 
 ### .wri — Windows Write Document
 - Made by: Microsoft
 - What it is: Documents from Write, the simple word processor bundled with Windows 1.0–3.11 and NT 3.x.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 
 ### .abw — AbiWord Document
 - Made by: AbiSource
 - What it is: The XML-based native format of the free AbiWord word processor.
 - In AnyDocument: Open and edit
-- Can do: Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 
 ### .pages — Apple Pages Document
@@ -418,7 +418,7 @@
 - Made by: John Gruber, 2004; CommonMark / GitHub Flavored Markdown
 - What it is: Plain text with light formatting symbols (# headings, **bold**, - lists) that converts cleanly to HTML. Also saved as .markdown.
 - In AnyDocument: Open and edit
-- Can do: See a live preview with GitHub-style tables, task lists and maths (KaTeX) as you type; Use toolbar buttons for headings, lists, links, images, code blocks and tables; Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
+- Can do: See a live preview with GitHub-style tables, task lists and maths (KaTeX) as you type; Use toolbar buttons for headings, lists, links, images, code blocks, tables, footnotes, note boxes and a table of contents; Edit with syntax highlighting, line numbers, code folding and bracket matching; Find & replace with regular expressions, go to line, change case, sort and de-duplicate lines; Reopen the file in another text encoding (UTF-8, UTF-16, Windows-1252, Shift_JIS, GBK and more) and switch line endings
 - Saves as: Markdown, HTML, DOCX, PDF, ODT, EPUB, TXT
 
 ### .tex — LaTeX Source Document
@@ -523,15 +523,15 @@
 - Made by: Microsoft, Office 2007+
 - What it is: The default Excel format: a ZIP package of XML sheets with values, formulas, formats and charts.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
-- Limits: Exports keep values, formulas, number formats, merged cells and column widths, but not cell colours or bold.
+- Limits: Macros are never run, and pivot tables you make are saved as plain results rather than live Excel pivot tables.
 
 ### .xls — Microsoft Excel 97–2003 Workbook
 - Made by: Microsoft
 - What it is: The legacy binary Excel format (BIFF8) used before Excel 2007.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 - Limits: Exports keep values, formulas, number formats, merged cells and column widths, but not cell colours or bold.
 
@@ -539,7 +539,7 @@
 - Made by: Microsoft
 - What it is: An XLSX workbook that can also contain VBA macros.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 - Limits: Macros (VBA) are never run; values, formulas and formats open normally. Saving writes a macro-free workbook.
 
@@ -547,28 +547,28 @@
 - Made by: Microsoft
 - What it is: A binary-encoded Excel 2007+ workbook that opens and saves faster for very large data.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 
 ### .xltx — Microsoft Excel Template
 - Made by: Microsoft
 - What it is: An Excel template used to start new workbooks.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 
 ### .xlt — Microsoft Excel 97–2003 Template
 - Made by: Microsoft
 - What it is: The legacy binary Excel template format.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 
 ### .xltm — Microsoft Excel Macro-Enabled Template
 - Made by: Microsoft
 - What it is: An Excel template that can contain VBA macros.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 - Limits: Macros (VBA) are never run; saving writes a macro-free workbook.
 
@@ -576,7 +576,7 @@
 - Made by: OASIS standard
 - What it is: The ISO-standard open spreadsheet format of LibreOffice Calc and Apache OpenOffice.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 - Limits: Exports keep values, formulas, number formats, merged cells and column widths, but not cell colours or bold.
 
@@ -584,21 +584,21 @@
 - Made by: OASIS standard
 - What it is: A template for OpenDocument spreadsheets.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 
 ### .fods — Flat OpenDocument Spreadsheet
 - Made by: OASIS standard
 - What it is: An OpenDocument spreadsheet stored as a single XML file.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 
 ### .numbers — Apple Numbers Spreadsheet
 - Made by: Apple
 - What it is: The spreadsheet format of Apple Numbers on Mac, iPhone and iPad.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, CSV, TSV, JSON, HTML, PDF
 - Limits: Tables open as editable sheets; charts and Numbers styling are not carried over.
 
@@ -606,56 +606,56 @@
 - Made by: RFC 4180
 - What it is: Plain-text tables with one record per line and fields separated by commas (or semicolons in many regions).
 - In AnyDocument: Open and edit
-- Can do: The delimiter (comma, semicolon, tab or pipe) is detected automatically and leading zeros are kept; Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: The delimiter (comma, semicolon, tab or pipe) is detected automatically and leading zeros are kept; Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 
 ### .tsv — Tab-Separated Values
 - Made by: —
 - What it is: Plain-text tables with fields separated by tab characters, common for data exports.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 
 ### .dif — Data Interchange Format
 - Made by: Software Arts (VisiCalc)
 - What it is: An early spreadsheet exchange format from the VisiCalc era.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 
 ### .slk — SYLK Symbolic Link
 - Made by: Microsoft
 - What it is: A text-based spreadsheet exchange format from Multiplan and early Excel.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 
 ### .sxc — StarOffice / OpenOffice.org 1.x Calc
 - Made by: Sun Microsystems
 - What it is: The pre-OpenDocument spreadsheet format of StarOffice and OpenOffice.org 1.x.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 
 ### .et — WPS Spreadsheets Workbook
 - Made by: Kingsoft WPS Office
 - What it is: The native spreadsheet format of WPS Office.
 - In AnyDocument: Open and edit
-- Can do: Edit cells in a fast grid with a formula bar and about 150 Excel-compatible functions (SUM, VLOOKUP, XLOOKUP, IF, SUMIFS and more); Format numbers as currency, percent, dates or text; bold, colours, alignment, wrapping, borders and merged cells; Sort, filter, freeze the top row, insert or delete rows and columns, fill down and fill series; Make column, bar, line, area, pie and scatter charts from a selection, and manage multiple sheets
+- Can do: Edit cells in a fast grid with a formula bar and more than 350 Excel-compatible functions, including XLOOKUP, LET, LAMBDA, FILTER and SORT; Format with number formats, cell styles, borders, conditional formatting, merged cells and tables; Sort, filter, freeze panes, group rows, validate data, remove duplicates, split text to columns, and use goal seek and subtotals; Make pivot tables, sparklines and column, bar, line, area, pie and scatter charts that open as real charts in Excel
 - Saves as: XLSX, XLSB, XLS, ODS, FODS, CSV, TSV, JSON, HTML, PDF
 
 ### .pptx — Microsoft PowerPoint Open XML Presentation
 - Made by: Microsoft, Office 2007+
 - What it is: The default PowerPoint format: slides, layouts, themes, notes and media in a ZIP package of XML parts.
 - In AnyDocument: Open and edit
-- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 
 ### .ppt — Microsoft PowerPoint 97–2003 Presentation
 - Made by: Microsoft
 - What it is: The legacy binary PowerPoint format used before PowerPoint 2007.
 - In AnyDocument: Open and edit
-- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 - Limits: Legacy PowerPoint files: slide text and pictures are recovered and rebuilt with simple title and body boxes.
 
@@ -663,7 +663,7 @@
 - Made by: Microsoft
 - What it is: A PPTX presentation that can contain VBA macros.
 - In AnyDocument: Open and edit
-- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 - Limits: Macros are never run; slides open normally.
 
@@ -671,14 +671,14 @@
 - Made by: Microsoft
 - What it is: A PPTX file set to open straight into slideshow mode.
 - In AnyDocument: Open and edit
-- Can do: The file opens straight into the full-screen slideshow, just like in PowerPoint; See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: The file opens straight into the full-screen slideshow, just like in PowerPoint; Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 
 ### .pps — Microsoft PowerPoint 97–2003 Slide Show
 - Made by: Microsoft
 - What it is: The legacy binary slide-show format that opens directly into presentation mode.
 - In AnyDocument: Open and edit
-- Can do: The file opens straight into the full-screen slideshow, just like in PowerPoint; See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: The file opens straight into the full-screen slideshow, just like in PowerPoint; Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 - Limits: Legacy PowerPoint shows: slide text and pictures are recovered and rebuilt with simple title and body boxes.
 
@@ -686,7 +686,7 @@
 - Made by: Microsoft
 - What it is: A macro-enabled slide show that opens straight into presentation mode.
 - In AnyDocument: Open and edit
-- Can do: The file opens straight into the full-screen slideshow, just like in PowerPoint; See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: The file opens straight into the full-screen slideshow, just like in PowerPoint; Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 - Limits: Macros are never run; slides open normally.
 
@@ -694,14 +694,14 @@
 - Made by: Microsoft
 - What it is: A PowerPoint template with themes, layouts and placeholder slides.
 - In AnyDocument: Open and edit
-- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 
 ### .pot — Microsoft PowerPoint 97–2003 Template
 - Made by: Microsoft
 - What it is: The legacy binary PowerPoint template format.
 - In AnyDocument: Open and edit
-- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 - Limits: Legacy PowerPoint templates: slide text and pictures are recovered.
 
@@ -709,7 +709,7 @@
 - Made by: Microsoft
 - What it is: A PowerPoint template that can contain VBA macros.
 - In AnyDocument: Open and edit
-- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 - Limits: Macros are never run; slides open normally.
 
@@ -717,28 +717,28 @@
 - Made by: OASIS standard
 - What it is: The ISO-standard open presentation format of LibreOffice Impress and Apache OpenOffice.
 - In AnyDocument: Open and edit
-- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 
 ### .otp — OpenDocument Presentation Template
 - Made by: OASIS standard
 - What it is: A template for OpenDocument presentations.
 - In AnyDocument: Open and edit
-- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 
 ### .fodp — Flat OpenDocument Presentation
 - Made by: OASIS standard
 - What it is: An OpenDocument presentation stored as one XML file.
 - In AnyDocument: Open and edit
-- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 
 ### .sxi — StarOffice / OpenOffice.org 1.x Impress
 - Made by: Sun Microsystems
 - What it is: The pre-OpenDocument presentation format of StarOffice and OpenOffice.org 1.x.
 - In AnyDocument: Open and edit
-- Can do: See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 
 ### .key — Apple Keynote Presentation
@@ -753,14 +753,14 @@
 - Made by: Scribus open-source project
 - What it is: The XML-based format of Scribus, the free desktop-publishing program.
 - In AnyDocument: Open and edit
-- Can do: Scribus pages open as editable frames you can move, resize and export; See each slide with its text, shapes, pictures, tables, charts and speaker notes; Move, resize and edit text boxes, shapes and images; change fonts, colours and backgrounds; Add, duplicate, hide, reorder (drag and drop) and delete slides; change the slide size; Present full-screen with keyboard controls, a progress bar and speaker notes
+- Can do: Scribus pages open as editable frames you can move, resize and export; Edit text, shapes, pictures, tables, charts, equations and diagrams on each slide; Use themes, layouts, transitions and animations; align, group, rotate, crop and layer objects; Add, duplicate, hide, reorder and delete slides, organise them in sections, and add comments and speaker notes; Present full-screen with a presenter view, pen and laser pointer
 - Saves as: PPTX, PDF, HTML slideshow, TXT outline, DOCX outline
 
 ### .idml — InDesign Markup Language
 - Made by: Adobe
 - What it is: An XML package exported from Adobe InDesign for exchange between versions and tools.
 - In AnyDocument: Open and edit
-- Can do: Story text from every InDesign spread opens as an editable document; Edit text with a full word-processor ribbon: paragraph styles, fonts, sizes, bold, italic, underline, colours and highlighting; Work with bulleted, numbered and checklist lists, tables (insert or delete rows and columns, shading), images, links and page breaks; Add comments, insert a table of contents, symbols and the date, and use find & replace with regular expressions; Change page size, orientation and margins, zoom, check spelling, have the text read aloud or dictate new text
+- Can do: Story text from every InDesign spread opens as an editable document; Edit text with a full word-processor ribbon: paragraph styles, themes, fonts, sizes, colours, effects, drop caps, borders and shading; Work with multilevel lists, tables with formulas and styles, pictures you can crop and wrap, shapes, charts and equations; Set headers, footers, page numbers, columns, section breaks, watermarks and page borders, and see real pages in the print layout; Track changes, add comments, compare two documents, and use find & replace with regular expressions; Insert footnotes, endnotes, captions, cross-references, citations, an index and a table of contents, or run a mail merge; Check spelling, have the text read aloud or dictate new text
 - Saves as: DOCX, ODT, RTF, PDF, HTML, Markdown, TXT, EPUB
 
 ### .indd — Adobe InDesign Document
@@ -815,14 +815,14 @@
 - Made by: W3C (formerly IDPF)
 - What it is: The open eBook standard used by Apple Books, Kobo, Google Play Books and most e-readers: reflowable XHTML chapters in a ZIP package.
 - In AnyDocument: Open and edit
-- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks, highlights and notes, and have chapters read aloud; Edit the text, add, rename, move or delete sections, change the title and author, and save the book as EPUB
 - Saves as: EPUB, DOCX, HTML, TXT
 
 ### .mobi — Mobipocket eBook
 - Made by: Mobipocket, later Amazon
 - What it is: The original Kindle-compatible eBook format, based on the PalmDOC database layout.
 - In AnyDocument: Open, read and export
-- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks, highlights and notes, and have chapters read aloud; Edit the text, add, rename, move or delete sections, change the title and author, and save the book as EPUB
 - Saves as: EPUB, DOCX, HTML, TXT
 - Limits: DRM-protected books cannot be opened.
 
@@ -830,7 +830,7 @@
 - Made by: Amazon
 - What it is: Kindle books in Mobipocket-based form, often protected with DRM.
 - In AnyDocument: Open, read and export
-- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks, highlights and notes, and have chapters read aloud; Edit the text, add, rename, move or delete sections, change the title and author, and save the book as EPUB
 - Saves as: EPUB, DOCX, HTML, TXT
 - Limits: Most purchased AZW books are DRM-protected and cannot be opened; DRM-free files open normally.
 
@@ -838,7 +838,7 @@
 - Made by: Amazon
 - What it is: The newer Kindle format with HTML5 and CSS3 styling.
 - In AnyDocument: Open, read and export
-- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks, highlights and notes, and have chapters read aloud; Edit the text, add, rename, move or delete sections, change the title and author, and save the book as EPUB
 - Saves as: EPUB, DOCX, HTML, TXT
 - Limits: DRM-protected books cannot be opened; DRM-free KF8 files open normally.
 
@@ -846,35 +846,35 @@
 - Made by: Mobipocket
 - What it is: Mobipocket books saved with the .prc extension, identical in structure to MOBI.
 - In AnyDocument: Open, read and export
-- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks, highlights and notes, and have chapters read aloud; Edit the text, add, rename, move or delete sections, change the title and author, and save the book as EPUB
 - Saves as: EPUB, DOCX, HTML, TXT
 
 ### .pdb — Palm Database eBook (PalmDOC)
 - Made by: Palm, Inc.
 - What it is: PalmDOC and eReader books from Palm OS devices.
 - In AnyDocument: Open, read and export
-- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks, highlights and notes, and have chapters read aloud; Edit the text, add, rename, move or delete sections, change the title and author, and save the book as EPUB
 - Saves as: EPUB, DOCX, HTML, TXT
 
 ### .fb2 — FictionBook 2
 - Made by: FictionBook community
 - What it is: An XML eBook format that is very popular in Russia and Eastern Europe.
 - In AnyDocument: Open, read and export
-- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks, highlights and notes, and have chapters read aloud; Edit the text, add, rename, move or delete sections, change the title and author, and save the book as EPUB
 - Saves as: EPUB, DOCX, HTML, TXT
 
 ### .fbz — Zipped FictionBook
 - Made by: FictionBook community
 - What it is: A FictionBook file compressed in a ZIP archive (also .fb2.zip).
 - In AnyDocument: Open, read and export
-- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks, highlights and notes, and have chapters read aloud; Edit the text, add, rename, move or delete sections, change the title and author, and save the book as EPUB
 - Saves as: EPUB, DOCX, HTML, TXT
 
 ### .cbz — Comic Book ZIP Archive
 - Made by: —
 - What it is: Comic books stored as numbered images inside a ZIP file.
 - In AnyDocument: Open, read and export
-- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks and have chapters read aloud; Edit chapter text and export the book again
+- Can do: Read with a table of contents, adjustable font size, typeface, line spacing and page width; Switch between paper, sepia and night themes and keep your place between visits; Search the whole book, add bookmarks, highlights and notes, and have chapters read aloud; Edit the text, add, rename, move or delete sections, change the title and author, and save the book as EPUB
 - Saves as: EPUB, DOCX, HTML, TXT
 
 ### .chm — Microsoft Compiled HTML Help
@@ -1101,42 +1101,42 @@
 - Made by: W3C / ISO 15948
 - What it is: A lossless image format with transparency, ideal for screenshots and graphics.
 - In AnyDocument: Open and edit
-- Can do: View with zoom and fit-to-screen; Rotate and flip, then save as PNG, JPG, WebP or PDF
+- Can do: Crop, resize, rotate, straighten and flip; Adjust brightness, contrast, colour and sharpness, or apply a filter; Add text, shapes, drawings, other pictures or a watermark; Blur or pixelate private details and remove a plain background; Save in the same format, or as PNG, JPG, WebP, BMP, ICO or PDF
 - Saves as: PNG, JPG, WebP, PDF
 
 ### .jpg — JPEG Image
 - Made by: Joint Photographic Experts Group
 - What it is: The most common photo format, using lossy compression (also .jpeg).
 - In AnyDocument: Open and edit
-- Can do: View with zoom and fit-to-screen; Rotate and flip, then save as PNG, JPG, WebP or PDF
+- Can do: Crop, resize, rotate, straighten and flip; Adjust brightness, contrast, colour and sharpness, or apply a filter; Add text, shapes, drawings, other pictures or a watermark; Blur or pixelate private details and remove a plain background; Save in the same format, or as PNG, JPG, WebP, BMP, ICO or PDF
 - Saves as: PNG, JPG, WebP, PDF
 
 ### .gif — Graphics Interchange Format
 - Made by: CompuServe
 - What it is: A 256-colour image format that also supports simple animation.
 - In AnyDocument: Open, read and export
-- Can do: View with zoom and fit-to-screen; Rotate and flip, then save as PNG, JPG, WebP or PDF
+- Can do: Crop, resize, rotate, straighten and flip; Adjust brightness, contrast, colour and sharpness, or apply a filter; Add text, shapes, drawings, other pictures or a watermark; Blur or pixelate private details and remove a plain background; Save in the same format, or as PNG, JPG, WebP, BMP, ICO or PDF
 - Saves as: PNG, JPG, WebP, PDF
 
 ### .webp — WebP Image
 - Made by: Google
 - What it is: A modern web image format with smaller files than JPEG and PNG.
 - In AnyDocument: Open and edit
-- Can do: View with zoom and fit-to-screen; Rotate and flip, then save as PNG, JPG, WebP or PDF
+- Can do: Crop, resize, rotate, straighten and flip; Adjust brightness, contrast, colour and sharpness, or apply a filter; Add text, shapes, drawings, other pictures or a watermark; Blur or pixelate private details and remove a plain background; Save in the same format, or as PNG, JPG, WebP, BMP, ICO or PDF
 - Saves as: PNG, JPG, WebP, PDF
 
 ### .bmp — Bitmap Image
 - Made by: Microsoft
 - What it is: An uncompressed Windows image format.
 - In AnyDocument: Open and edit
-- Can do: View with zoom and fit-to-screen; Rotate and flip, then save as PNG, JPG, WebP or PDF
+- Can do: Crop, resize, rotate, straighten and flip; Adjust brightness, contrast, colour and sharpness, or apply a filter; Add text, shapes, drawings, other pictures or a watermark; Blur or pixelate private details and remove a plain background; Save in the same format, or as PNG, JPG, WebP, BMP, ICO or PDF
 - Saves as: PNG, JPG, WebP, PDF
 
 ## Converter details
 
 ### Word (DOCX) to PDF
 - How: Open the DOCX, then choose Save / Export ▸ PDF. Pages follow your paper size, orientation and margins.
-- What carries over: Text, headings, lists, tables, images and colours carry over. Very complex Word layouts (text boxes, columns) may shift.
+- What carries over: Text, headings, lists, tables, images, colours, headers, footers and columns carry over. Line breaks can differ a little from Word when a font is not installed on your device.
 
 ### Word (DOCX) to ODT
 - How: Open the DOCX and choose Save / Export ▸ OpenDocument text (.odt).
@@ -1183,12 +1183,12 @@
 - What carries over: Only text is recovered from Apple's private format, not styles or layout.
 
 ### PDF to Word (DOCX)
-- How: Open the PDF and choose Save / Export ▸ Word document — text (.docx).
-- What carries over: Each page's text becomes editable paragraphs with page breaks. Layout, fonts and images are not rebuilt, and scanned PDFs without a text layer give no text (there is no OCR).
+- How: Open the PDF and choose Save / Export ▸ Word document, text and headings (.docx).
+- What carries over: Headings, paragraphs, bullet lists, bold and italics become editable text with page breaks. Page layout and images are not rebuilt, and scanned PDFs without a text layer give no text (there is no OCR).
 
 ### PDF to PNG
-- How: Open the PDF and choose Save / Export ▸ Pages as PNG images (.zip).
-- What carries over: Every page is rendered at twice its normal size and packed into one ZIP file.
+- How: Open the PDF and choose Save / Export ▸ This page as a picture (.png), or All pages as PNG pictures (.zip).
+- What carries over: Pages are rendered at high resolution, with your notes and edits included.
 
 ### PDF to Text
 - How: Open the PDF and choose Save / Export ▸ Plain text (.txt).
@@ -1224,7 +1224,7 @@
 
 ### PPTX to PDF
 - How: Open the presentation and choose Save / Export ▸ PDF. Each slide becomes one page at the slide's own size.
-- What carries over: Text, shapes, pictures, tables, charts and backgrounds are rendered as they look in AnyDocument.
+- What carries over: Text, shapes, pictures, tables, charts and backgrounds are drawn as they look in AnyDocument.
 
 ### PPT to PowerPoint (PPTX)
 - How: Open the old .ppt file and choose Save / Export ▸ PowerPoint (.pptx).
